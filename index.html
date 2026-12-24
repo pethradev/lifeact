@@ -62,6 +62,7 @@ h1{font-size:32px;line-height:1.05;font-weight:700}
   <button id="zzz"><svg width="26" height="26" viewBox="0 0 24 24" fill="#ffd23d" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z"/></svg><b>Hora de dormir</b></button>
   <div class="box" id="roHb" hidden><div class="bh"><h2>Rotina de hoje</h2><button class="sb" id="roHm"></button></div><ul class="list" id="roH"></ul></div>
   <div class="box" id="des"><div class="bh"><h2>Desejos do dia</h2><button class="sb" id="deN" aria-label="Abrir a loja de recompensas"></button></div><p class="hint" id="deS"></p><ul class="list" id="deL"></ul><button class="wide" id="deB">Sortear desejos</button></div>
+  <div class="box" id="cau"><h2>Cautela</h2><p class="hint">Coisas para evitar hoje e cuidar de você. Marque as que conseguiu: cada uma vale +1 🙂.</p><ul class="list" id="cauL"></ul><button class="wide" id="cauB">🎲 Trocar todos</button></div>
   <h2 class="gh" id="gh2">Mente e vida</h2>
   <div id="grid2" class="gr"></div>
   <p id="save"></p>
@@ -76,7 +77,7 @@ nav [aria-current=page]{color:var(--link);background:var(--press)}
 :root{--link:light-dark(#1658e8,#ffd23d);--err:light-dark(#b3201a,#ffb3ad)}
 html{background:var(--bg2)}
 .gr{overflow:clip!important}.list .sm{display:inline-block}
-@media(max-width:619px){.gr .top{gap:7px}.gr .top svg{width:38px;height:38px}.gr .top b{font-size:17px;white-space:nowrap}.need{padding-inline:12px 8px!important}}
+@media(max-width:379px){.gr .top b{font-size:15.5px!important}}@media(max-width:619px){.gr .top{gap:7px}.gr .top svg{width:38px;height:38px}.gr .top b{font-size:17px;white-space:nowrap}.need{padding-inline:12px 8px!important}}
 #hCal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px 4px;text-align:center;font-size:13px;color:var(--soft)}#hCal em{font-style:normal;font-weight:600}
 #hCal svg,#hCal i{display:block;width:32px;max-width:100%;aspect-ratio:1;margin:0 auto;border-radius:50%}#hCal i{background:var(--track)}#hCal .fut{opacity:.35}#hCal .now span{font-weight:700;color:var(--link)}
 .list li>.hf{flex:none!important;width:40px;align-self:flex-start}.hf+div{flex:1}.list li p{margin-top:3px;font-size:15px;white-space:pre-line}
@@ -116,7 +117,7 @@ b,label,.sb,.wide,.chips button,.filebtn,#toast button{font-weight:700}
 .it h3{margin:14px 0 8px}.ks{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:10px;align-items:center;width:100%;text-align:left;min-height:48px;padding:4px 0}.ks b,.ks small{display:block}.ks small{color:var(--soft)}.it .ks .qd i{aspect-ratio:1/1.6;border-radius:3px;background:linear-gradient(0deg,#35c24f var(--p),var(--track) var(--p))}
 .ckl.all{font-size:18px;border-bottom:2px solid var(--line);padding-bottom:6px}#zrC .ckl{margin:0;min-height:44px;line-height:1.2}.go:disabled{opacity:.45}
 .fg{width:30px;height:30px;flex:none}.fgc{display:flex;align-items:center;gap:8px;text-align:left;border:0}.fgc small{display:block;font-size:13px}.fgc>span{max-width:none!important}.fgh{display:flex;align-items:center;gap:14px}.fgh .fg{width:62px;height:62px}.fgh h2{margin:0;font-size:28px}#fgS b{font-size:18px}
-.pt>span b{white-space:nowrap}.bh>b{flex:none}.cof{display:flex;align-items:center;gap:14px;margin-bottom:6px}.cof svg{flex:none}.cof h2{margin:0}.cof strong{font-size:30px;line-height:1.1;font-family:"Baloo 2",sans-serif}.nr{padding-top:8px;font-weight:400}.nr>span{display:flex;justify-content:space-between}.nr output{font-weight:700}.nr small{display:block;color:var(--soft);font-size:13px;margin-bottom:-6px}#npR p{margin-top:4px;font-size:15px}#npR b{font-size:18px}.gr .need{border-bottom:2px solid var(--line)!important}.gr .need.fim{border-bottom:0!important}[hidden]{display:none!important}#qk{position:fixed;right:max(16px,calc(50vw - 300px));bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:3;width:62px;height:62px;border-radius:50%;background:#ffd23d;color:#12275c;display:grid;place-items:center;box-shadow:0 4px 14px #0006}.mn #qk{bottom:136px}#t-painel{padding-bottom:64px}#say{cursor:pointer}.qks{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-bottom:8px}#dqk h3{margin:16px 0 8px}#dqk .chips button{text-align:left;padding-block:8px;overflow-wrap:anywhere}#pqL{display:grid;gap:10px;margin-top:12px}#pqD.ok{color:light-dark(#157a2d,#8df0a0)}#pqD.late{color:var(--err)}#dbv{text-align:center}#dbv h2{font-size:26px;margin-bottom:8px}#bvA{min-height:130px;display:grid;place-content:center;gap:8px}.bvb{display:grid;grid-template-columns:44px 170px;gap:10px;align-items:center}.bvb svg{width:40px;height:40px}.bvb .bar{display:block}.bvp{width:84px;height:84px;border-radius:50%;background:#ffd23d;color:#12275c;font-size:60px;line-height:80px;font-weight:700}.bve{font-size:34px}#bvP{display:flex;justify-content:center;gap:8px;margin:16px 0}#bvP i{width:10px;height:10px;border-radius:50%;background:var(--track)}#bvP .on{background:var(--btn)}#hgB{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#hgB button{background:var(--press);border-radius:16px;padding:10px 12px;text-align:left;min-height:64px}#hgB b,#hgB small{display:block;line-height:1.2}#hgB small{color:var(--soft);font-size:13px;margin-top:3px}#hgB [aria-pressed=true]{background:var(--btn);color:#fff}#hgB [aria-pressed=true] small{color:#fff}:root:is([data-tm=branco],[data-tm=preto]) #hgB button{border:2px solid var(--bd)}:root:is([data-tm=branco],[data-tm=preto]) #hgB [aria-pressed=true]{background:var(--card);color:var(--btn);border:3px solid var(--btn)}:root:is([data-tm=branco],[data-tm=preto]) #hgB [aria-pressed=true] small{color:var(--soft)}::placeholder{color:var(--soft);opacity:.85}#fmB{display:grid;gap:8px;margin-top:12px}#fmB button{margin:0;min-height:58px;font-size:18px}#fmA{margin-top:8px}#wcB{display:grid;gap:8px;margin-top:12px}#wcB button{margin:0;min-height:58px;font-size:18px}.list .mp{color:var(--link);font-weight:700;margin-top:4px}#foL h3,#siL h3{margin:16px 0 8px}#dfo,#dsi{padding-bottom:0!important}#saAdd .vm{color:var(--link)}.fot{position:sticky;top:-24px;background:var(--card);padding:24px 0 6px;margin-top:-20px;z-index:1}.fob{position:sticky;bottom:0;background:var(--card);display:grid;grid-template-columns:auto 1fr;gap:8px;padding:12px 0 18px;margin-top:12px;z-index:1}.fob .go{margin:0;min-height:48px}.fob .sb{min-height:48px}.qt{display:grid;grid-template-columns:minmax(0,1fr) 104px 24px;gap:8px;align-items:center;padding:4px 0}.qt input{margin:0!important}.qt b{color:var(--soft)}.qt.tt{border-top:2px solid var(--line);margin-top:6px;padding-top:10px}.tip.rouba{background:light-dark(#ffe3e0,#6b1d24)}.list li.bq{display:block}.bq .ed{display:block;width:100%;text-align:left;padding:0}.bq .bar{display:block;height:14px;padding:2px;margin-top:6px}.bq .bar i{display:block}.lvt h2{font-size:22px}.lvt{margin-bottom:4px}#lvBox{scroll-margin-top:12px}.lvh{display:flex;align-items:center;gap:8px}.lvh .ed{flex:1;width:auto!important}#feP{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#feP button{background:var(--press);border-radius:16px;padding:12px 6px;min-height:68px}#feP b,#feP small{display:block;line-height:1.25}#feP small{color:var(--soft);font-size:13px;margin-top:3px}:root:is([data-tm=branco],[data-tm=preto]) #feP button{border:2px solid var(--bd)}.dv{flex:1;min-width:0;margin:0}.dv summary{display:block;padding:6px 0;color:inherit;font-weight:400;list-style:none}.dv summary::before{content:none!important}.dv summary b,.dv summary span{display:block}.dv p{white-space:pre-wrap;overflow-wrap:anywhere;padding-bottom:8px}.cmo{white-space:pre-wrap}.mod_{border-top:2px solid var(--line);padding-top:12px;margin-top:14px}.hts.ou{max-width:170px;margin-top:4px}.atb{display:block;width:100%;text-align:left;padding:0;font-size:15px}.atb small{color:var(--soft);font-size:13px}.ix{display:flex;align-items:center;gap:14px;margin-bottom:12px}.ix strong{font-size:52px;line-height:1;font-family:"Baloo 2",sans-serif}.ix b,.ix span{display:block}.ix b{font-size:19px}.ix span{font-size:14px;color:var(--soft)}.st.two2{grid-template-columns:1fr 1fr}.cw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:13px;color:var(--soft)}.cw i{font-style:normal;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--track);font-size:20px;margin-bottom:3px}.cw .now span{font-weight:700;color:var(--link)}#dmod{margin-bottom:76px;margin-top:auto}.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}.mg button{min-height:78px;max-width:none;background:var(--press);color:var(--ink);gap:5px;font-size:15px}
+.pt>span b{white-space:nowrap}.bh>b{flex:none}.cof{display:flex;align-items:center;gap:14px;margin-bottom:6px}.cof svg{flex:none}.cof h2{margin:0}.cof strong{font-size:30px;line-height:1.1;font-family:"Baloo 2",sans-serif}.nr{padding-top:8px;font-weight:400}.nr>span{display:flex;justify-content:space-between}.nr output{font-weight:700}.nr small{display:block;color:var(--soft);font-size:13px;margin-bottom:-6px}#npR p{margin-top:4px;font-size:15px}#npR b{font-size:18px}.gr .need{border-bottom:2px solid var(--line)!important}.gr .need.fim{border-bottom:0!important}[hidden]{display:none!important}#qk{position:fixed;right:max(16px,calc(50vw - 300px));bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:3;width:62px;height:62px;border-radius:50%;background:#ffd23d;color:#12275c;display:grid;place-items:center;box-shadow:0 4px 14px #0006}.mn #qk{bottom:136px}#t-painel{padding-bottom:64px}#say{cursor:pointer}.qks{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-bottom:8px}#dqk h3{margin:16px 0 8px}#dqk .chips button{text-align:left;padding-block:8px;overflow-wrap:anywhere}#pqL{display:grid;gap:10px;margin-top:12px}#pqD.ok{color:light-dark(#157a2d,#8df0a0)}#pqD.late{color:var(--err)}#dbv{text-align:center}#dbv h2{font-size:26px;margin-bottom:8px}#bvA{min-height:130px;display:grid;place-content:center;gap:8px}.bvb{display:grid;grid-template-columns:44px 170px;gap:10px;align-items:center}.bvb svg{width:40px;height:40px}.bvb .bar{display:block}.bvp{width:84px;height:84px;border-radius:50%;background:#ffd23d;color:#12275c;font-size:60px;line-height:80px;font-weight:700}.bve{font-size:34px}#bvP{display:flex;justify-content:center;gap:8px;margin:16px 0}#bvP i{width:10px;height:10px;border-radius:50%;background:var(--track)}#bvP .on{background:var(--btn)}#hgB{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#hgB button{background:var(--press);border-radius:16px;padding:10px 12px;text-align:left;min-height:64px}#hgB b,#hgB small{display:block;line-height:1.2}#hgB small{color:var(--soft);font-size:13px;margin-top:3px}#hgB [aria-pressed=true]{background:var(--btn);color:#fff}#hgB [aria-pressed=true] small{color:#fff}:root:is([data-tm=branco],[data-tm=preto]) #hgB button{border:2px solid var(--bd)}:root:is([data-tm=branco],[data-tm=preto]) #hgB [aria-pressed=true]{background:var(--card);color:var(--btn);border:3px solid var(--btn)}:root:is([data-tm=branco],[data-tm=preto]) #hgB [aria-pressed=true] small{color:var(--soft)}::placeholder{color:var(--soft);opacity:.85}#fmB{display:grid;gap:8px;margin-top:12px}#fmB button{margin:0;min-height:58px;font-size:18px}#fmA{margin-top:8px}#wcB{display:grid;gap:8px;margin-top:12px}#wcB button{margin:0;min-height:58px;font-size:18px}.list .mp{color:var(--link);font-weight:700;margin-top:4px}#foL h3,#siL h3{margin:16px 0 8px}#dfo,#dsi{padding-bottom:0!important}#saAdd .vm{color:var(--link)}.fot{position:sticky;top:-24px;background:var(--card);padding:24px 0 6px;margin-top:-20px;z-index:1}.fob{position:sticky;bottom:0;background:var(--card);display:grid;grid-template-columns:auto 1fr;gap:8px;padding:12px 0 18px;margin-top:12px;z-index:1}.fob .go{margin:0;min-height:48px}.fob .sb{min-height:48px}.qt{display:grid;grid-template-columns:minmax(0,1fr) 104px 24px;gap:8px;align-items:center;padding:4px 0}.qt input{margin:0!important}.qt b{color:var(--soft)}.qt.tt{border-top:2px solid var(--line);margin-top:6px;padding-top:10px}.tip.rouba{background:light-dark(#ffe3e0,#6b1d24)}.list li.bq{display:block}.bq .ed{display:block;width:100%;text-align:left;padding:0}.bq .bar{display:block;height:14px;padding:2px;margin-top:6px}.bq .bar i{display:block}.lvt h2{font-size:22px}.lvt{margin-bottom:4px}#lvBox{scroll-margin-top:12px}.lvh{display:flex;align-items:center;gap:8px}.lvh .ed{flex:1;width:auto!important}#feP{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#feP button{background:var(--press);border-radius:16px;padding:12px 6px;min-height:68px}#feP b,#feP small{display:block;line-height:1.25}#feP small{color:var(--soft);font-size:13px;margin-top:3px}:root:is([data-tm=branco],[data-tm=preto]) #feP button{border:2px solid var(--bd)}.dv{flex:1;min-width:0;margin:0}.dv summary{display:block;padding:6px 0;color:inherit;font-weight:400;list-style:none}.dv summary::before{content:none!important}.dv summary b,.dv summary span{display:block}.dv p{white-space:pre-wrap;overflow-wrap:anywhere;padding-bottom:8px}.cmo{white-space:pre-wrap}.qdo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}.qdo[hidden]{display:none}.qdo input{min-width:0;width:100%}#skMb small{display:block;font-weight:400;margin-top:4px}.wkt{flex:1;min-width:0;text-align:left;padding:0}.wkt .hint{display:block}#ftI img{display:block;width:100%;max-height:62vh;object-fit:contain;border-radius:18px}#dft .sb2{margin-top:14px}#eqI{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:14px auto;touch-action:none;cursor:grab;background:var(--press);outline-offset:4px;user-select:none;-webkit-user-select:none}#eqI img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.emg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.emg.p{grid-template-columns:repeat(3,minmax(0,1fr))}.emc{display:block;text-align:center;background:var(--press);border-radius:18px;padding:12px 8px;min-width:0}.emc b,.emc small{display:block;line-height:1.25;overflow-wrap:anywhere}.emc b{font-size:15px;margin-top:4px}.emc small{font-size:13px;color:var(--soft)}.emc .bar{display:block;margin:6px 0 4px;background:var(--track)}.mdl{width:76px;height:78px;display:block;margin:0 auto}#emI .mdl{width:130px;height:134px}#fface .mdl{height:134px}#emN li{justify-content:flex-start;gap:12px}#emN li>.mini{flex:0 0 44px;width:44px}#emN li>div{flex:1}.list .rkn{font-size:22px;color:var(--ink)}.mini .mdl{width:40px;height:41px}#emN li:not(.tem) .mdl{filter:grayscale(1);opacity:.4}.rkb{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:6px 0}.rkn{flex:none;width:34px;text-align:center;font-weight:700;font-size:20px}:root:is([data-tm=branco],[data-tm=preto]) .emc{border:2px solid var(--bd)}.mod_{border-top:2px solid var(--line);padding-top:12px;margin-top:14px}.hts.ou{max-width:170px;margin-top:4px}.atb{display:block;width:100%;text-align:left;padding:0;font-size:15px}.atb small{color:var(--soft);font-size:13px}.ix{display:flex;align-items:center;gap:14px;margin-bottom:12px}.ix strong{font-size:52px;line-height:1;font-family:"Baloo 2",sans-serif}.ix b,.ix span{display:block}.ix b{font-size:19px}.ix span{font-size:14px;color:var(--soft)}.st.two2{grid-template-columns:1fr 1fr}.cw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:13px;color:var(--soft)}.cw i{font-style:normal;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--track);font-size:20px;margin-bottom:3px}.cw .now span{font-weight:700;color:var(--link)}#dmod{margin-bottom:76px;margin-top:auto}.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}.mg button{min-height:78px;max-width:none;background:var(--press);color:var(--ink);gap:5px;font-size:15px}
 #emo{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px}.em{flex:none;border-radius:16px;padding:7px 13px;background:#ffffff2b;color:#fff;font-size:13px;line-height:1.25}.em b{display:block;font-size:15px}.em span{display:block;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.em.bom{background:#0f6b2b}.em.mau{background:#b3261e}
 #des,#roHb,#rmB{margin:0}#deN{font-size:17px}.ed b{font-weight:600}
 .st.q4{grid-template-columns:repeat(4,minmax(0,1fr))}.q4 b{font-size:18px}
@@ -217,6 +218,7 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
 </section>
 <section id="t-vida" hidden>
   <div class="head"><div><h1>Vida acontecendo</h1><strong id="viB"></strong><p id="viS"></p></div></div>
+  <div class="chips cl sbs"><button data-t="vida" aria-pressed="true">Geral</button><button data-t="resumo" aria-pressed="false">Semana</button></div>
   <div class="box"><h2>Salário de estrelas</h2><div class="st two2" id="viF"></div><p class="key">Previsão se você mantiver a média. Semana inteira em 100% paga 60; em 80%, 43; em 50%, 21. O bônus do mês vai até 120. Dia sem nenhum registro conta como zero.</p></div>
   <div class="box"><h2>Últimos 7 dias</h2><div id="viC"></div></div>
   <div class="box"><div class="bh"><h2>O que entra na conta</h2><b id="viG" style="white-space:nowrap"></b></div><div id="viP"></div><p class="key">Média das barras que já têm registro (70%) e da sua rotina (30%). Toque em uma barra para ver o motivo.</p></div>
@@ -232,14 +234,14 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
 </section>
 <section id="t-comida" hidden>
   <div class="head"><div><h1>Alimentação</h1><strong id="cmB"></strong><p id="cmS"></p></div><span class="pill" id="cmP" aria-label="Pães em 7 dias"></span></div>
-  <div class="box"><h2>Como você comeu?</h2><form id="cmform"><div><b>O que foi? (vazio é o dia todo)</b><div class="chips" id="cmR" style="margin-top:6px"></div></div><div id="alB"><b>O que você comeu?</b><p class="hint">Cada toque soma uma porção, até 3. Depois, zera.</p><div class="chips" id="alC" style="margin-top:6px"></div><div class="sb2"><button type="button" class="sb" id="alP">Personalizado</button><button type="button" class="sb" id="alMais">Exibir mais</button></div><details id="qtD" hidden><summary>Pôr gramas ou ml (opcional)</summary><div id="qtL"></div><label class="qt tt" id="qtWb"><span>Prato todo</span><input id="alW" type="number" inputmode="numeric" min="1" max="5000"><b>g</b></label><p class="key">Vazio usa uma porção média. Pesou o prato inteiro? Preencha só “Prato todo”. Bebida com ml digitado soma na água; a adocicada soma metade.</p></details></div>
+  <div class="box"><h2>Como você comeu?</h2><form id="cmform"><div><b>O que foi? (vazio é o dia todo)</b><div class="chips" id="cmR" style="margin-top:6px"></div></div><div><b>Quando foi?</b><div class="chips" id="cmQu" style="margin-top:6px"><button type="button" data-v="a">Agora</button><button type="button" data-v="o">Outro dia ou hora</button></div><div class="qdo" id="cmBx" hidden><label>Dia<input id="cmD" type="date"></label><label>Hora (opcional)<input id="cmH" type="time"></label></div></div><div id="alB"><b>O que você comeu?</b><p class="hint">Cada toque soma uma porção, até 3. Depois, zera.</p><div class="chips" id="alC" style="margin-top:6px"></div><div class="sb2"><button type="button" class="sb" id="alP">Personalizado</button><button type="button" class="sb" id="alMais">Exibir mais</button></div><details id="qtD" hidden><summary>Pôr gramas ou ml (opcional)</summary><div id="qtL"></div><label class="qt tt" id="qtWb"><span>Prato todo</span><input id="alW" type="number" inputmode="numeric" min="1" max="5000"><b>g</b></label><p class="key">Vazio usa uma porção média. Pesou o prato inteiro? Preencha só “Prato todo”. Bebida com ml digitado soma na água; a adocicada soma metade.</p></details></div>
     <p class="tip" id="agE" style="margin:0" hidden></p>
     <div class="tip" id="npR" style="margin:0" hidden></div>
     <div><b>Como te deixou? (opcional)</b><div class="chips" id="cmSa" style="margin-top:6px"></div></div>
     <details id="cmDet"><summary>Ajustar detalhes</summary><div style="display:grid;gap:14px;padding-top:6px"><div><b>Como foi?</b><div class="chips" id="cmK" style="margin-top:6px"></div></div><div><b>Quanto?</b><div class="chips" id="cmQ" style="margin-top:6px"></div></div><div id="cmPb"><div class="bh" style="margin:0"><b>O que tinha no prato?</b><button type="button" class="lk" id="npX" hidden>Limpar</button></div><p class="hint">Preenche sozinho pelos alimentos. Ajuste se quiser.</p><div id="npL"></div></div>
-    <label>Anotação<input id="cmN" maxlength="120" autocomplete="off"></label><label>Dia (vazio é hoje)<input id="cmD" type="date"></label>
+    <label>Anotação<input id="cmN" maxlength="120" autocomplete="off"></label>
     <label class="ckl" style="margin:0"><input type="checkbox" id="cmF" checked> Subir também a barra Fome</label></div></details><p class="err" id="cmE" role="alert"></p><button class="go">Anotar</button></form></div>
-  <div class="box"><h2>Só bebi algo</h2><p class="hint" style="margin-bottom:10px">Fora das refeições. Conta como 💧, não como 🥖.</p><form id="bbF"><div class="chips" id="bbC"></div><div id="bbQ" hidden><label>Quantos ml?<input id="bbM" type="number" inputmode="numeric" min="1" max="5000"></label><div class="chips" id="bbP" style="margin-top:8px"><button type="button" data-m="200">200</button><button type="button" data-m="300">300</button><button type="button" data-m="500">500</button><button type="button" data-m="1000">1 L</button></div></div><p class="tip" id="bbE" style="margin:0" hidden></p><p class="err" id="bbR" role="alert"></p><button class="go">Anotar bebida</button><button type="button" class="wide" id="bbO" style="margin:0">Personalizado</button></form><ul class="list" id="bbL" style="margin-top:12px"></ul></div>
+  <div class="box"><h2>Só bebi algo</h2><p class="hint" style="margin-bottom:10px">Fora das refeições. Conta como 💧, não como 🥖.</p><form id="bbF"><div class="chips" id="bbC"></div><div id="bbQ" hidden><label>Quantos ml?<input id="bbM" type="number" inputmode="numeric" min="1" max="5000"></label><div class="chips" id="bbP" style="margin-top:8px"><button type="button" data-m="200">200</button><button type="button" data-m="300">300</button><button type="button" data-m="500">500</button><button type="button" data-m="1000">1 L</button></div><div style="margin-top:12px"><div><b>Quando foi?</b><div class="chips" id="bbQu" style="margin-top:6px"><button type="button" data-v="a">Agora</button><button type="button" data-v="o">Outro dia ou hora</button></div><div class="qdo" id="bbBx" hidden><label>Dia<input id="bbD" type="date"></label><label>Hora (opcional)<input id="bbH" type="time"></label></div></div></div></div><p class="tip" id="bbE" style="margin:0" hidden></p><p class="err" id="bbR" role="alert"></p><button class="go">Anotar bebida</button><button type="button" class="wide" id="bbO" style="margin:0">Personalizado</button></form><ul class="list" id="bbL" style="margin-top:12px"></ul></div>
   <div class="box"><h2>Últimos 7 dias</h2><div id="cmW" class="cw"></div><p class="key">🥗 saudável, 🍽️ equilibrado, 🍕 menos saudável. Um dia saudável rende até 0,2 coração extra; um dia ruim desconta 0,1 desses extras, nunca dos 10 da saúde.</p><p class="tip" id="cmC" hidden></p></div>
   <div class="box"><h2>Pães por dia 🥖</h2><div id="paC"></div><p class="key">Comer sempre rende pão, e a qualidade decide quantos: almoço, jantar e brunch dão de 1 a 4; café da manhã, até 3; lanchinho, ceia e sobremesa, até 2; o dia todo de uma vez, até 6. Ajustar a barra Fome na Home não rende pão: é só para dizer como você está.</p></div>
   <div class="box"><h2>Seu prato em 7 dias</h2><p class="hint" id="ptS"></p><div id="ptL"></div><div class="tip" id="ptD" style="display:grid;gap:8px" hidden></div><p class="key">Baseado no prato saudável de Harvard (metade verduras, legumes e frutas) e nas orientações da OMS. Os alimentos usam valores médios de uma porção caseira. É uma estimativa e não substitui um nutricionista.</p></div>
@@ -247,7 +249,8 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
   <div class="pair"><div class="box"><h2>O que mais aparece em 30 dias</h2><div id="cmT"></div></div><div class="box"><h2>Histórico</h2><ul class="list" id="cmL"></ul></div></div>
 </section>
 <section id="t-corpo" hidden>
-  <div class="head"><div><h1>Corpo</h1><strong id="cBig"></strong><p id="cSub"></p></div></div>
+  <div class="head"><div><h1>Saúde</h1><strong id="cBig"></strong><p id="cSub"></p></div></div>
+  <div class="chips cl sbs"><button data-t="saude" aria-pressed="false">Geral</button><button data-t="corpo" aria-pressed="true">Corpo</button></div>
   <div class="box"><h2>Registrar peso</h2><form id="pform"><div class="two"><label>Peso (kg)<input id="pkg" inputmode="decimal" autocomplete="off" placeholder="70,5"></label><label>Dia (vazio é hoje)<input id="pdia" type="date"></label></div><p class="err" id="perr" role="alert"></p><button class="go">Anotar peso</button></form></div>
   <div class="box"><h2>Evolução do peso</h2><div id="cChart"></div><div class="st" id="cStats"></div><p class="tip" id="cTip" hidden></p></div>
   <div class="pair"><div class="box"><h2 id="imcT0">Altura e meta</h2><div class="two"><label>Altura (cm)<input id="alt" inputmode="decimal" autocomplete="off"></label><label>Peso que quero (kg)<input id="meta" inputmode="decimal" autocomplete="off"></label></div><p class="err" id="merr" role="alert" style="margin-top:8px"></p>
@@ -271,6 +274,7 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
 </section>
 <section id="t-saude" hidden>
   <div class="head"><div><h1>Saúde</h1><strong id="saBig"></strong><p id="saSub"></p><div id="saH"></div></div></div>
+  <div class="chips cl sbs"><button data-t="saude" aria-pressed="true">Geral</button><button data-t="corpo" aria-pressed="false">Corpo</button></div>
   <div class="box" id="saTip" role="alert" hidden></div>
   <button class="okb" id="saOk"></button>
   <div class="box"><h2>O que você está sentindo?</h2><div id="saNow"></div><b style="display:block;margin:14px 0 6px">Adicionar sintoma</b><div class="chips" id="saAdd"></div><form id="saOut" hidden style="margin-top:10px"><label>O que é?<input id="sout" maxlength="40" autocomplete="off"></label><button class="go">Adicionar</button></form><p class="key">Cada sintoma tem um peso. Quanto mais forte e mais tempo, menos corações. Tudo fica guardado até você marcar que está saudável ou que aquilo passou.</p></div>
@@ -326,6 +330,11 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
   <div class="box" id="wkQ" hidden><h2>Está feliz sem trabalhar agora?</h2><div class="chips"><button data-v="1">Sim</button><button data-v="0">Não</button></div><p class="key">Se sim, nada muda. Se não, isso pesa na Felicidade e na Tranquilidade.</p></div>
   <div id="wkL"></div>
 </section>
+<section id="t-emb" hidden>
+  <div class="head"><div><h1>Emblemas</h1><strong id="emB"></strong><p>áreas com emblema</p></div></div>
+  <div class="box"><h2>Onde você mais junta moedas</h2><div class="chips" id="emJ"><button type="button" data-v="7">7 dias</button><button type="button" data-v="30">30 dias</button><button type="button" data-v="s">Sempre</button></div><ul class="list" id="emR" style="margin-top:8px"></ul><p class="hint" id="emZ"></p><p class="key">A ordem compara cada moeda com o que um dia bom costuma render nela, porque um raio e um litro de água não valem o mesmo.</p></div>
+  <div class="box"><h2>Todos os emblemas</h2><div class="emg" id="emA"></div><p class="key">Papel, cartolina, latão, cobre, bronze, prata, ouro, pérola, diamante e obsidiana. O Papel pede cerca de 3 dias bons; a Obsidiana, uns 800. As moedas não são gastas, então dias de descanso não tiram nada.</p></div>
+</section>
 <section id="t-loja" hidden>
   <div class="head"><div><h1>Loja de recompensas</h1><strong id="ljBig"></strong><p>estrelas acumuladas, já sem o que você gastou. Elas não expiram.</p><p id="ljR"></p></div></div>
   <div class="box"><div class="bh"><h2>Prêmios</h2><button class="sb" id="prA">Novo</button></div><ul class="list" id="ljL"></ul><p class="key">Repetir o mesmo prêmio em 7 dias encarece 25% por vez. Nos que custam 500 ou mais e nos que envolvem dinheiro, são 50% por vez, contando 30 dias. Em “Mudar preço” você também troca o nome ou apaga.</p></div>
@@ -336,16 +345,18 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
 </section>
 <section id="t-skills" hidden>
   <div class="head"><div><h1>Skills</h1><p>O que você sabe fazer, e quão bem.</p></div><button class="pill" id="skA">Nova</button></div>
-  <div id="skL"></div><p class="fk">Suba ou desça os quadradinhos nos botões, ou deixe as subhabilidades subirem: cada uma vale até 2 quadradinhos.</p>
+  <div id="skL"></div><p class="fk">Suba ou desça os quadradinhos nos botões, ou deixe as subhabilidades subirem: cada uma vale até 2 quadradinhos, e você pode mudar isso em “editar”.</p>
 </section>
 <section id="t-resumo" hidden>
-  <div class="head"><div><h1>Resumo da semana</h1></div></div>
+  <div class="head"><div><h1>Vida acontecendo</h1><strong>Semana</strong><p>Cada semana comparada com a anterior.</p></div></div>
+  <div class="chips cl sbs"><button data-t="vida" aria-pressed="false">Geral</button><button data-t="resumo" aria-pressed="true">Semana</button></div>
   <div class="box"><div class="bh"><button class="sb" id="rsP" aria-label="Semana anterior">‹</button><h2 id="rsT"></h2><button class="sb" id="rsN" aria-label="Próxima semana">›</button></div><p id="rsH" style="font-weight:600"></p><ul class="list" id="rsL" style="margin-top:8px"></ul></div>
   <div class="box"><h2>O que parece ter ligação</h2><div id="rsG" style="display:grid;gap:8px"></div><p class="key">São coincidências nos seus registros dos últimos 60 dias, não uma prova de causa.</p></div>
 </section>
 <section id="t-perfil" hidden>
   <div class="pfh"><label class="ft"><span id="pfF"></span><input type="file" id="pfI" accept="image/*" aria-label="Escolher foto"></label><div><h1 id="pfN"></h1><p><button id="pfG" aria-label="Seu cristal"></button><span id="pfE"></span></p><button id="pfX" hidden>Remover foto</button></div></div><p class="err" id="pfS" role="alert"></p>
   <div class="box"><div class="fgh"><span id="fgI"></span><div><h2 id="fgN"></h2><p class="hint">seguidos com registro</p></div></div><div class="st" id="fgS" style="margin-top:12px"></div><p class="key" id="fgE"></p></div>
+  <div class="box"><h2>Meus emblemas</h2><div class="emg p" id="epL"></div><p class="hint" id="epV"></p><button class="wide" id="epB">Ver ranking e emblemas</button></div>
   <div class="box"><h2>Minha rádio</h2><b id="rdN" aria-live="polite"></b><input type="range" class="rg az" id="rdT" min="0" max="1" step="any" value="0" aria-label="Posição da música"><div class="key" id="rdD" style="margin:0;text-align:right">0:00 / 0:00</div>
     <div class="rdc"><button class="sb" id="rdR" aria-pressed="false">Aleatório</button><button class="rb" id="rdA" aria-label="Anterior"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 5L9 12l10 7zM5 5h3v14H5z"/></svg></button><button class="rb big" id="rdP"></button><button class="rb" id="rdX" aria-label="Próxima"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M5 5l10 7-10 7zM16 5h3v14h-3z"/></svg></button></div>
     <label class="filebtn">Adicionar músicas<input type="file" id="rdF" accept="audio/*,.mp3" multiple></label><p class="err" id="rdS" role="alert" style="margin-top:8px"></p><ul class="list" id="rdL" style="margin-top:8px"></ul><p class="key">As músicas ficam só neste aparelho e tocam enquanto o app estiver aberto.</p></div>
@@ -367,7 +378,7 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:700;font-size:18px;paddi
 </main>
 <nav aria-label="Principal"><button data-t="painel"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5.500 9.500V20h13V9.500"/></svg>Home</button><button id="bmod" aria-haspopup="dialog"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="8.500" cy="17" r="2.500"/></svg>Modificadores</button><button data-t="perfil"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4.500"/><path d="M4 21c.6-5 4-7 8-7s7.400 2 8 7"/></svg>Perfil</button></nav>
 <div id="mini" hidden><button id="mnN"></button><button id="mnP"></button><button id="mnX" aria-label="Próxima"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5 5l10 7-10 7zM16 5h3v14h-3z"/></svg></button></div>
-<dialog id="dmod" aria-labelledby="mdq"><div class="dh"><h2 id="mdq">Modificadores</h2><button class="x" aria-label="Fechar"></button></div><div class="mg"><button data-t="humor"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14q4 4 8 0M9 9v.5M15 9v.5"/></svg>Humor</button><button data-t="saude"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20C4 15 2.500 11 3 8c.6-4 6-5 9-.8C15 3 20.400 4 21 8c.5 3-1 7-9 12z"/><path d="M7 12h2.500l1.500-3 2 5 1.500-2H17"/></svg>Saúde</button><button data-t="mov"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2 1.500 4 1 5-1.500l7 6.500c1.500 1.500 6 1 6 4.500v1.500H3zM10.500 12l2-2M13 14l2-2"/></svg>Treino</button><button data-t="sono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z"/></svg>Sono</button><button data-t="fe"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 9h12"/></svg>Espiritual</button><button data-t="rotina"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg>Rotina</button><button data-t="vida"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 14c0-5-3.500-7.500-9-7.500C3 12 6.500 14.500 12 14zM12 11c0-5 3.500-8 9-8 0 5.500-3.500 8.500-9 8z"/></svg>Vida</button><button data-t="comida"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-2.500-2-7.500-1.500-8 4 0 4.500 3 9 5.500 9 1 0 1.500-.6 2.500-.6s1.500.6 2.500.6c2.500 0 5.500-4.500 5.500-9-.5-5.500-5.500-6-8-4zM12 8c0-2.500 1-4.500 3.500-5"/></svg>Alimentação</button><button data-t="corpo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 10a7 7 0 0 1 10 0l-3 3h-4zM12 13l1.500-3"/></svg>Corpo</button><button data-t="metas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.500"/><path d="M12 12h.01"/></svg>Metas</button><button data-t="fin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9c-1.500-1.500-6-1.500-6 .8 0 2.800 6 1.700 6 4.400 0 2.300-4.500 2.300-6 .8"/></svg>Finanças</button><button data-t="estudo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 3.500 5.500 3.500 2.500 4.500v14c3-1 6.500-1 9.500 1.500 3-2.500 6.500-2.500 9.500-1.500v-14C18.500 3.500 15 3.500 12 6zM12 6v14"/></svg>Intelecto</button><button data-t="gente"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.500" cy="8" r="3.500"/><path d="M2 20c.4-4 3-6 6.500-6s6 2 6.500 6M15.500 4.800a3.500 3.500 0 0 1 0 6.400M18 14.300c2.300.7 3.700 2.600 4 5.700"/></svg>Pessoas</button><button data-t="trab"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="8.500" rx="1.500"/><path d="M12 11.500V15M2 15h20M4.500 15v6M19.500 15v6"/></svg>Trabalho</button><button data-t="inter"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.200 5.300 5.800.5-4.400 3.800 1.300 5.600L12 15.200 7.100 18.200l1.300-5.600L4 8.800l5.800-.5zM5 21h14"/></svg>Interesses</button><button data-t="skills"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V14M9 20V10M14 20V7M19 20V4"/></svg>Skills</button><button data-t="loja"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1 11H5zM8 9V7a4 4 0 0 1 8 0v2"/></svg>Loja</button><button data-t="resumo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M7 15l3 2.500 6-4.500"/></svg>Semana</button></div></dialog>
+<dialog id="dmod" aria-labelledby="mdq"><div class="dh"><h2 id="mdq">Modificadores</h2><button class="x" aria-label="Fechar"></button></div><div class="mg"><button data-t="humor"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14q4 4 8 0M9 9v.5M15 9v.5"/></svg>Humor</button><button data-t="saude"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20C4 15 2.500 11 3 8c.6-4 6-5 9-.8C15 3 20.400 4 21 8c.5 3-1 7-9 12z"/><path d="M7 12h2.500l1.500-3 2 5 1.500-2H17"/></svg>Saúde</button><button data-t="mov"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c2 1.500 4 1 5-1.500l7 6.500c1.500 1.500 6 1 6 4.500v1.500H3zM10.500 12l2-2M13 14l2-2"/></svg>Treino</button><button data-t="sono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z"/></svg>Sono</button><button data-t="fe"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 9h12"/></svg>Espiritual</button><button data-t="rotina"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg>Rotina</button><button data-t="vida"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 14c0-5-3.500-7.500-9-7.500C3 12 6.500 14.500 12 14zM12 11c0-5 3.500-8 9-8 0 5.500-3.500 8.500-9 8z"/></svg>Vida</button><button data-t="comida"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-2.500-2-7.500-1.500-8 4 0 4.500 3 9 5.500 9 1 0 1.500-.6 2.500-.6s1.500.6 2.500.6c2.500 0 5.500-4.500 5.500-9-.5-5.500-5.500-6-8-4zM12 8c0-2.500 1-4.500 3.500-5"/></svg>Alimentação</button><button data-t="metas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.500"/><path d="M12 12h.01"/></svg>Metas</button><button data-t="fin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9c-1.500-1.500-6-1.500-6 .8 0 2.800 6 1.700 6 4.400 0 2.300-4.500 2.300-6 .8"/></svg>Finanças</button><button data-t="estudo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 3.500 5.500 3.500 2.500 4.500v14c3-1 6.500-1 9.500 1.500 3-2.500 6.500-2.500 9.500-1.500v-14C18.500 3.500 15 3.500 12 6zM12 6v14"/></svg>Intelecto</button><button data-t="gente"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.500" cy="8" r="3.500"/><path d="M2 20c.4-4 3-6 6.500-6s6 2 6.500 6M15.500 4.800a3.500 3.500 0 0 1 0 6.400M18 14.300c2.300.7 3.700 2.600 4 5.700"/></svg>Pessoas</button><button data-t="trab"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="8.500" rx="1.500"/><path d="M12 11.500V15M2 15h20M4.500 15v6M19.500 15v6"/></svg>Trabalho</button><button data-t="inter"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.200 5.300 5.800.5-4.400 3.800 1.300 5.600L12 15.200 7.100 18.200l1.300-5.600L4 8.800l5.800-.5zM5 21h14"/></svg>Interesses</button><button data-t="skills"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V14M9 20V10M14 20V7M19 20V4"/></svg>Skills</button><button data-t="emb"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 21.500l5-3 5 3-1.500-7.500"/></svg>Emblemas</button><button data-t="loja"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1 11H5zM8 9V7a4 4 0 0 1 8 0v2"/></svg>Loja</button></div></dialog>
 
 <style>
 #toast{position:fixed;left:50%;bottom:84px;z-index:5;transform:translate(-50%,260%);visibility:hidden;width:min(440px,calc(100% - 24px));background:#0a1c4d;color:#fff;border-radius:20px;padding:8px 8px 8px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;transition:transform .25s,visibility .25s;box-shadow:0 6px 20px #0006}
@@ -492,6 +503,10 @@ h3{margin:0;font-size:17px;border-top:2px solid var(--line);padding-top:12px}
 <dialog id="dbq" aria-labelledby="bqq"><div class="dh"><h2 id="bqq"></h2><button class="x" aria-label="Fechar"></button></div><form id="bqform"><label>Nome<input id="bqN" maxlength="40" autocomplete="off"></label><div class="two"><label>Quanto está aqui (§)<input id="bqS" inputmode="decimal" autocomplete="off"></label><label>Limite do cartão (§)<input id="bqLi" inputmode="decimal" autocomplete="off"></label></div><p class="key" id="bqH" style="margin:0"></p><div class="two"><label>Fatura fecha no dia<input id="bqF" type="number" inputmode="numeric" min="1" max="31"></label><label>Vence no dia<input id="bqV" type="number" inputmode="numeric" min="1" max="31"></label></div><p class="key">Não coloque número de cartão nem senha: o app não precisa deles. Sem os dias, considero vencimento no dia 10 do mês seguinte.</p><p class="err" id="bqE" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="bqD" style="margin:0">Remover banco</button></form></dialog>
 <dialog id="dcc" aria-labelledby="ccq"><div class="dh"><h2 id="ccq"></h2><button class="x" aria-label="Fechar"></button></div><form id="ccform"><label>O que você comprou?<input id="ccNo" maxlength="60" autocomplete="off"></label><div class="two"><label>Valor total (§)<input id="ccV" inputmode="decimal" autocomplete="off"></label><label>Parcelas<input id="ccQ" type="number" inputmode="numeric" min="1" max="120"></label></div><div class="chips" id="ccPre"><button type="button" data-n="1">1x</button><button type="button" data-n="2">2x</button><button type="button" data-n="3">3x</button><button type="button" data-n="6">6x</button><button type="button" data-n="10">10x</button><button type="button" data-n="12">12x</button></div><div><b>Em qual banco?</b><div class="chips" id="ccB" style="margin-top:6px"></div></div><div class="two"><label>Dia (vazio é hoje)<input id="ccD" type="date"></label><label>Parcelas já pagas<input id="ccJ" type="number" inputmode="numeric" min="0" max="120" placeholder="0"></label></div><div class="tip" id="ccX" style="margin:0;display:grid;gap:4px" hidden></div><p class="key">Se tiver juros, coloque o total já com eles.</p><p class="err" id="ccE" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="ccDel" style="margin:0">Apagar compra</button></form></dialog>
 <dialog id="dcp" aria-labelledby="cpq"><div class="dh"><h2 id="cpq"></h2><button class="x" aria-label="Fechar"></button></div><form id="cpform"><p id="cpT"></p><p class="key">Marque só quando pagar o total. Pagar menos que isso costuma gerar juros altos no banco.</p><button class="go">Sim, subtrair do caixa</button><button type="button" class="wide" id="cpN" style="margin:0">Não, só marcar como paga</button></form></dialog>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="emDefs"></defs></svg>
+<dialog id="demb" aria-labelledby="emq"><div class="dh"><h2 id="emq"></h2><button class="x" aria-label="Fechar"></button></div><div id="emI"></div><p id="emT" style="text-align:center;font-size:20px;font-weight:700"></p><p id="emP" style="text-align:center"></p><label class="ckl" id="emXb"><input type="checkbox" id="emX"> Exibir no meu perfil</label><p class="tip" id="emC"></p><button type="button" class="wide" id="emG">Ir para a aba</button><h3 style="margin-top:16px">Níveis</h3><ul class="list" id="emN"></ul></dialog>
+<dialog id="dft" aria-labelledby="ftQ"><div class="dh"><h2 id="ftQ"></h2><button class="x" aria-label="Fechar"></button></div><div id="ftI"></div><div class="sb2"><button type="button" class="sb" id="ftE">Enquadrar</button><button type="button" class="sb" id="ftT">Trocar foto</button></div></dialog>
+<dialog id="denq" aria-labelledby="eqQ"><div class="dh"><h2 id="eqQ">Enquadrar foto</h2><button class="x" aria-label="Fechar"></button></div><p class="hint">Arraste a foto e use a barra para aproximar.</p><div id="eqI" tabindex="0" role="application" aria-label="Foto. Use as setas para mover"></div><label>Zoom<input type="range" class="rg az" id="eqZ" min="1" max="4" step="0.05"></label><button type="button" class="go" id="eqS" style="width:100%">Salvar enquadramento</button><button type="button" class="wide" id="eqC">Centralizar</button></dialog>
 <dialog id="dre" aria-labelledby="req"><div class="dh"><h2 id="req">Pedido respondido</h2><button class="x" aria-label="Fechar"></button></div><form id="reform"><p id="prT" style="font-weight:700"></p><label>Como foi? (opcional)<textarea id="prC" rows="4" maxlength="1000"></textarea></label><button class="go">Marcar como respondido</button></form></dialog>
 <dialog id="dal" aria-labelledby="alq"><div class="dh"><h2 id="alq">Outro alimento</h2><button class="x" aria-label="Fechar"></button></div><form id="alform"><label>Qual?<input id="alNo" maxlength="40" autocomplete="off"></label><div class="chips" id="alT"></div><label>Tamanho da porção, em <span id="alPu">g</span> (opcional)<input id="alPo" type="number" inputmode="numeric" min="1" max="2000" placeholder="100"></label><div><b>Mais ou menos quanto a porção tem de cada coisa?</b><div id="alN"></div></div><p class="err" id="alE" role="alert"></p><button class="go">Salvar e usar</button></form><div id="alMb" hidden><h3 style="margin:16px 0 8px">Meus alimentos</h3><div class="chips tg" id="alM"></div></div></dialog>
 <dialog id="dqk" aria-labelledby="qkq"><div class="dh"><h2 id="qkq">Registro rápido</h2><button class="x" aria-label="Fechar"></button></div><div class="qks"><p class="hint" id="qkS" aria-live="polite"></p><button type="button" class="sb" id="qkU" hidden>Desfazer</button></div><div class="chips" id="qkA"></div><h3>O que você mais repete</h3><div class="chips" id="qkR"></div><h3>Como está seu dia?</h3><div class="faces" id="qkH" style="margin:0"></div><div id="qkFb"><h3>Falta hoje</h3><ul class="list" id="qkF"></ul></div><button type="button" class="wide" id="qkM">Anotar com detalhes</button></dialog>
@@ -502,10 +517,10 @@ h3{margin:0;font-size:17px;border-top:2px solid var(--line);padding-top:12px}
 <dialog id="dbv" aria-labelledby="bvq"><div class="dh"><span></span><button class="x" aria-label="Fechar"></button></div><div id="bvA"></div><h2 id="bvq"></h2><p id="bvX"></p><div id="bvP" aria-hidden="true"></div><button class="go" id="bvG" style="width:100%"></button><button type="button" class="wide" id="bvE">Escolher o que aparece</button></dialog>
 <dialog id="dpr" aria-labelledby="prq"><div class="dh"><h2 id="prq"></h2><button class="x" aria-label="Fechar"></button></div><form id="prform"><label>Qual é o prêmio?<input id="prn" maxlength="80" autocomplete="off" placeholder="Noite de cinema"></label><label>Quantas estrelas custa?<input id="prc" type="number" inputmode="numeric" min="1" max="99999"></label><label>Envolve dinheiro? Até quantos % do que está livre na conta (vazio é não)<input id="prp" type="number" inputmode="numeric" min="0" max="100"></label><p class="err" id="prerr" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="prdel" style="margin:0">Apagar prêmio</button></form></dialog>
 
-<dialog id="dsk" aria-labelledby="skq"><div class="dh"><h2 id="skq"></h2><button class="x" aria-label="Fechar"></button></div><form id="skform"><label>Nome<input id="skn" maxlength="60" autocomplete="off"></label><div id="skTb"><b>Tema</b><div class="chips" id="skT" style="margin-top:6px"></div></div><label id="skN">O que você sabe fazer?<textarea id="sknota" rows="3" maxlength="300"></textarea></label><p class="err" id="skerr" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="skdel" style="margin:0">Apagar</button></form></dialog>
-<dialog id="dpv" aria-labelledby="pvq"><div class="dh"><h2 id="pvq"></h2><button class="x" aria-label="Fechar"></button></div><div class="ph"><span class="av gd" id="pvF"></span><span><small id="pvT"></small><small id="pvC"></small></span></div><div id="pvB"></div><div class="chips" id="pvA" style="margin-top:14px" hidden></div><label style="margin-top:12px">O que rolou? (opcional)<input id="pvn" maxlength="120" autocomplete="off"></label><div class="sb2"><button class="sb gb" id="pvM"></button><button class="sb gb" id="pvP"></button></div><div class="ctt" id="pvL"></div><p class="tip" id="pvO" style="white-space:pre-line" hidden></p><h3 style="margin-top:16px">Interações</h3><ul class="list" id="pvH"></ul><button class="wide" id="pvE">Editar</button></dialog>
+<dialog id="dsk" aria-labelledby="skq"><div class="dh"><h2 id="skq"></h2><button class="x" aria-label="Fechar"></button></div><form id="skform"><label>Nome<input id="skn" maxlength="60" autocomplete="off"></label><div id="skTb"><b>Tema</b><div class="chips" id="skT" style="margin-top:6px"></div></div><label id="skN">O que você sabe fazer?<textarea id="sknota" rows="3" maxlength="300"></textarea></label><label id="skMb">No nível máximo, vale até <output id="skMo"></output><input type="range" class="rg az" id="skM" min="0.5" max="10" step="0.5"><small class="hint">Uma subhabilidade mais importante pode valer mais. Conforme você sobe o nível dela, a skill ganha esses quadradinhos aos poucos.</small></label><p class="err" id="skerr" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="skdel" style="margin:0">Apagar</button></form></dialog>
+<dialog id="dpv" aria-labelledby="pvq"><div class="dh"><h2 id="pvq"></h2><button class="x" aria-label="Fechar"></button></div><div class="ph"><button type="button" class="av gd" id="pvF" aria-label="Ver foto" style="padding:0"></button><span><small id="pvT"></small><small id="pvC"></small></span></div><div id="pvB"></div><div class="chips" id="pvA" style="margin-top:14px" hidden></div><label style="margin-top:12px">O que rolou? (opcional)<input id="pvn" maxlength="120" autocomplete="off"></label><div class="sb2"><button class="sb gb" id="pvM"></button><button class="sb gb" id="pvP"></button></div><div class="ctt" id="pvL"></div><p class="tip" id="pvO" style="white-space:pre-line" hidden></p><h3 style="margin-top:16px">Interações</h3><ul class="list" id="pvH"></ul><button class="wide" id="pvE">Editar</button></dialog>
 
-<dialog id="dpe" aria-labelledby="peq"><div class="dh"><h2 id="peq"></h2><button class="x" aria-label="Fechar"></button></div><form id="peform"><div class="ph"><label class="ft sm2"><span id="peF"></span><input type="file" id="peI" accept="image/*" aria-label="Escolher foto"></label><span><small>Toque para pôr uma foto</small><button type="button" class="lk" id="peX" hidden>Remover foto</button></span></div><label>Nome<input id="pen" maxlength="60" autocomplete="off"></label><div><b>Que relação vocês têm?</b><div class="chips" id="petp" style="margin-top:6px"></div></div><label id="pexB" hidden>Qual?<input id="pex" maxlength="30" autocomplete="off"></label>
+<dialog id="dpe" aria-labelledby="peq"><div class="dh"><h2 id="peq"></h2><button class="x" aria-label="Fechar"></button></div><form id="peform"><div class="ph"><label class="ft sm2"><span id="peF"></span><input type="file" id="peI" accept="image/*" aria-label="Escolher foto"></label><span><small>Toque para pôr uma foto</small><button type="button" class="lk" id="peZ" hidden>Enquadrar</button> <button type="button" class="lk" id="peX" hidden>Remover foto</button></span></div><label>Nome<input id="pen" maxlength="60" autocomplete="off"></label><div><b>Que relação vocês têm?</b><div class="chips" id="petp" style="margin-top:6px"></div></div><label id="pexB" hidden>Qual?<input id="pex" maxlength="30" autocomplete="off"></label>
 <label>Duradouro <output id="pego"></output><input type="range" class="rg az" id="peg" min="0" max="100"></label><label>Momento <output id="pemo"></output><input type="range" class="rg az" id="pem" min="0" max="100"></label>
 <div id="peCt" style="display:grid;gap:12px"><label>Telefone<input id="pet" type="tel" maxlength="40" autocomplete="off"></label><label>E-mail<input id="pee" type="email" maxlength="120" autocomplete="off"></label><label>Instagram<input id="pei" maxlength="80" autocomplete="off" placeholder="@usuario"></label><label>Outras redes (uma por linha)<textarea id="per" rows="2" maxlength="600"></textarea></label></div><label>Anotações<textarea id="peo" rows="2" maxlength="600"></textarea></label><p class="err" id="peerr" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="pedel" style="margin:0">Remover da lista</button></form></dialog>
 <dialog id="din_" aria-labelledby="inq"><div class="dh"><h2 id="inq"></h2><button class="x" aria-label="Fechar"></button></div><form id="inform"><label>Nome<input id="inn" maxlength="60" autocomplete="off"></label><label>Quadradinhos <output id="invo"></output><input type="range" class="rg az" id="inv" min="0" max="10" step="1"></label><p class="err" id="inerr" role="alert"></p><button class="go">Salvar</button><button type="button" class="wide del" id="indel" style="margin:0">Apagar</button></form></dialog>
@@ -731,7 +746,7 @@ function drawPanel(){
   pior=sl?null:worst?.id||null;
   $('#zzz b').textContent=sl?'Acordei':'Hora de dormir';
   {const t=P().tema,h=document.documentElement,x=t=='preto'?'preto':t=='branco'&&!sl?'branco':'';h.dataset.tm=x;h.style.colorScheme=sl||t=='escuro'||x=='preto'?'dark':t=='claro'||x=='branco'?'light':''} // dormindo, a tela fica sempre escura
-  saudar();rotulos();drawEmo();drawDes();drawRmHome();drawRotH();document.body.classList.toggle('zz',!!sl);
+  saudar();rotulos();drawEmo();drawDes();drawCau();drawRmHome();drawRotH();document.body.classList.toggle('zz',!!sl);
 }
 $('#grid').onclick=$('#grid2').onclick=e=>{
   const b=e.target.closest('.need');if(!b)return;const n=by[b.id.slice(2)];
@@ -776,8 +791,8 @@ $('#mlv').onchange=e=>{const id=cur.id,v=clamp(e.target.value/100-(id=='social'?
 $('#faces').innerHTML=facesHtml('f');
 $('#faces').onclick=e=>{
   const b=e.target.closest('button');if(!b)return;const id=cur.id,c={t:Date.now(),v:b.dataset.v*25};
-  act(s=>{s.mood[id]=[...s.mood[id],c].slice(-30)});$('#mood').close();
-  toast({text:'Check-in de '+cur.nome.toLowerCase()+' anotado',undo:()=>act(s=>{s.mood[id]=s.mood[id].filter(x=>x.t!==c.t)})});
+  act(s=>{s.mood[id]=[...s.mood[id],c].slice(-30)});const d=hoje(),dv0=D[mon(d)]?.dv?.[d]||0;if(id=='diversao')edit(mon(d),m=>{m.dv={...m.dv,[d]:Math.max(dv0,Math.round(c.v/25))}});$('#mood').close();
+  toast({text:'Check-in de '+cur.nome.toLowerCase()+' anotado',undo:()=>{act(s=>{s.mood[id]=s.mood[id].filter(x=>x.t!==c.t)});if(id=='diversao')edit(mon(d),m=>{m.dv={...m.dv,[d]:dv0}})}});
 };
 
 /* ---------- gráficos ---------- */
@@ -1008,7 +1023,7 @@ function ganhos_(){ // cada conquista: {d, p}
 const idade=d=>Math.max(0,(at12(hoje())-at12(d))/DAY);
 // Acontecimentos do dia (aba Humor): somam ou tiram smileys
 const COI={feliz:['Me fez feliz',3],orgulho:['Me deu orgulho',3],paz:['Me acalmou',2],tedio:['Me entediou',-1],estresse:['Me estressou',-2],medo:['Me deixou ansiosa',-2],triste:['Me deixou triste',-3],raiva:['Me deixou zangada',-3]};
-const coisas=()=>memo('co',coisas_),coisas_=()=>[...all('coisas').map(x=>({d:x.d,p:(COI[x.k]||['',0])[1]})),...[...new Set(gras().map(x=>x.d))].map(d=>({d,p:1})),...FE().pedidos.filter(p=>p.ok).map(p=>({d:p.ok,p:5}))]; // gratidão do dia soma 1; oração respondida, 5
+const coisas=()=>memo('co',coisas_),coisas_=()=>[...all('coisas').map(x=>({d:x.d,p:(COI[x.k]||['',0])[1]})),...[...new Set(gras().map(x=>x.d))].map(d=>({d,p:1})),...FE().pedidos.filter(p=>p.ok).map(p=>({d:p.ok,p:5})),...Object.entries(J().cuid||{}).filter(([,c])=>c.n||c.ok?.length).map(([d,c])=>({d,p:c.n||Math.min(3,c.ok.length)}))]; // gratidão do dia soma 1; oração respondida, 5
 const somaS=n=>[...ganhos(),...coisas()].filter(g=>idade(g.d)<n).reduce((a,g)=>a+g.p,0);
 const curva=(l,n,k)=>{const x=l.filter(g=>idade(g.d)<n).reduce((a,g)=>a+g.p*(1-idade(g.d)/n),0);return Math.sign(x)*(1-Math.exp(-Math.abs(x)/k))}; // de -1 a 1; o recente pesa mais
 const peso_=(n,k)=>curva(ganhos(),n,k);
@@ -1650,7 +1665,7 @@ const ZERA=[ // [id, nome, como limpar a cópia dos dados]
  ['fin','Finanças, bancos, cartão e contas fixas',n=>{n.cartoes=norm('cartoes',null);mesesD(n,d=>{d.din=[]});n.fixos=norm('fixos',null);tiraP(n,'caixa')}],
  ['trab','Trabalhos',n=>{n.trab=norm('trab',null)}],
  ['gente','Pessoas, fotos e interações',n=>{mesesD(n,d=>{d.inter=[]});n.pessoas=norm('pessoas',null);for(const i in n)if(i.startsWith('fp-'))n[i]=norm(i,null)}],
- ['inter','Interesses e confetes',n=>{mesesD(n,d=>{d.conf=[]});n.interesses=norm('interesses',null)}],
+ ['inter','Interesses e confetes',n=>{mesesD(n,d=>{d.conf=[];delete d.dv});n.interesses=norm('interesses',null)}],
  ['skills','Skills',n=>{n.skills=norm('skills',null)}],
  ['jogo','Desejos, estrelas gastas e prêmios',n=>{n.jogo=norm('jogo',null)}],
  ['perfil','Perfil: nome, foto, gostos e frases',n=>{tiraP(n,'nome','gosto','nao','hob','fra');n.foto=norm('foto',null)}],
@@ -1707,46 +1722,102 @@ const estrelas=()=>memo('est',estrelas_);const estrelas_=()=>fontes().reduce((a,
 
 /* ---------- desejos do dia ---------- */
 const DES={
- social:['Mandar mensagem para alguém de quem você sente saudade','Ligar para alguém querido','Chamar alguém para um café','Elogiar alguém de verdade','Conversar com alguém sem o celular na mão'],
- diversao:['Ver um episódio de algo que você ama','Dançar uma música inteira','Jogar alguma coisa por 20 minutos','Ler algo só por prazer','Rever um vídeo que te faz rir'],
- fome:['Fazer um lanche caprichado','Experimentar um sabor novo','Comer uma refeição sem olhar telas'],
- energia:['Deitar 30 minutos mais cedo','Tirar um cochilo curto','Ficar 10 minutos de olhos fechados'],
- higiene:['Tomar um banho demorado','Cuidar da pele com calma','Trocar a roupa de cama'],
- ambiente:['Arrumar um cantinho da casa','Abrir as janelas e deixar o sol entrar','Acender uma vela ou um incenso','Mudar um objeto de lugar'],
- agua:['Beber um copo de água agora','Fazer um chá gelado ou uma água com limão'],
- mov:['Dar uma volta no quarteirão','Alongar por 5 minutos','Subir a escada ouvindo uma música animada'],
- espirito:['Fazer uma oração com calma','Ler um salmo','Agradecer por três coisas','Orar por alguém que você ama'],
- intelecto:['Aprender uma palavra nova','Ler sobre um assunto que você não conhece','Ver um documentário curto','Explicar para alguém algo que você estudou'],
- tranquilidade:['Respirar fundo por 3 minutos','Ficar uma hora sem redes sociais','Escrever o que está na sua cabeça','Olhar o céu por 5 minutos'],
- felicidade:['Fazer algo que você adorava quando criança','Anotar três coisas boas de hoje','Dar um passo pequeno em um sonho'],
- disciplina:['Terminar a tarefa que você está adiando','Organizar a mesa por 10 minutos'],
- financas:['Passar o dia sem gastar com bobagem','Guardar um trocado para um sonho']
+ social:['Mandar mensagem para alguém de quem você sente saudade','Ligar para alguém querido','Chamar alguém para um café','Elogiar alguém de verdade','Conversar com alguém sem o celular na mão','Mandar uma foto antiga para quem está nela','Perguntar a alguém como foi o dia e ouvir até o fim','Agradecer alguém por algo pequeno','Fazer uma refeição com companhia','Marcar um encontro que está só na promessa'],
+ diversao:['Ver um episódio de algo que você ama','Dançar uma música inteira','Jogar alguma coisa por 20 minutos','Ler algo só por prazer','Rever um vídeo que te faz rir','Cantar uma música em voz alta','Fazer algo só porque é divertido','Montar uma playlist nova','Rever um filme que você sabe de cor','Passear por um lugar diferente'],
+ fome:['Fazer um lanche caprichado','Experimentar um sabor novo','Comer uma refeição sem olhar telas','Preparar algo que lembra a infância','Montar um prato bem colorido','Comer com calma, sentindo o sabor'],
+ energia:['Deitar 30 minutos mais cedo','Tirar um cochilo curto','Ficar 10 minutos de olhos fechados','Deixar o quarto escuro e silencioso hoje','Guardar o celular meia hora antes de dormir','Fazer uma pausa sem fazer nada'],
+ higiene:['Tomar um banho demorado','Cuidar da pele com calma','Trocar a roupa de cama','Vestir algo que te faz bem','Cuidar das unhas','Usar aquele perfume guardado'],
+ ambiente:['Arrumar um cantinho da casa','Abrir as janelas e deixar o sol entrar','Acender uma vela ou um incenso','Mudar um objeto de lugar','Separar três coisas para doar','Limpar a tela do celular e do computador','Deixar a mesa vazia no fim do dia'],
+ agua:['Beber um copo de água agora','Fazer um chá gelado ou uma água com limão','Deixar uma garrafa cheia por perto','Beber água antes do próximo café'],
+ mov:['Dar uma volta no quarteirão','Alongar por 5 minutos','Subir a escada ouvindo uma música animada','Descer um ponto antes ou estacionar mais longe','Levantar e andar um pouco a cada hora','Soltar os ombros e o pescoço'],
+ espirito:['Fazer uma oração com calma','Ler um salmo','Agradecer por três coisas','Orar por alguém que você ama','Ler um capítulo da Bíblia sem pressa','Ouvir um louvor de olhos fechados','Rever um pedido que já foi respondido'],
+ intelecto:['Aprender uma palavra nova','Ler sobre um assunto que você não conhece','Ver um documentário curto','Explicar para alguém algo que você estudou','Ler 10 páginas de um livro','Resolver um desafio de lógica','Anotar uma pergunta que você quer responder','Revisar algo que você aprendeu na semana'],
+ tranquilidade:['Respirar fundo por 3 minutos','Ficar uma hora sem redes sociais','Escrever o que está na sua cabeça','Olhar o céu por 5 minutos','Ouvir uma música calma do começo ao fim','Tomar algo quente sem pressa','Fazer uma coisa de cada vez por uma hora','Dizer não a algo que pode esperar'],
+ felicidade:['Fazer algo que você adorava quando criança','Anotar três coisas boas de hoje','Dar um passo pequeno em um sonho','Tirar uma foto de algo bonito','Comemorar uma vitória pequena','Rever fotos de um dia feliz','Fazer uma gentileza sem contar a ninguém'],
+ disciplina:['Terminar a tarefa que você está adiando','Organizar a mesa por 10 minutos','Planejar o dia de amanhã','Responder aquela mensagem pendente','Fazer primeiro o mais chato','Arrumar a cama'],
+ financas:['Passar o dia sem gastar com bobagem','Guardar um trocado para um sonho','Anotar todos os gastos de hoje','Cancelar algo que você não usa','Usar o que já tem em casa antes de comprar']
 };
+const NDES=3,PAGOS=3; // desejos por dia (o extra, da oração, é à parte)
+const estDes=l=>{const o=l.filter(d=>d.ok);return(Math.min(PAGOS,o.filter(d=>!d.x).length)+o.filter(d=>d.x).length)*BONUS};
 const sorte=l=>l[Math.floor(Math.random()*l.length)];
 // Família e amigos: entra quem está com o momento baixo, ou perto do neutro e há 5 dias ou mais sem contato
+// Também quem tem laço forte (duradouro 60 ou mais) e está há 4 dias ou mais sem interação
 function desejoP(fora){
-  const t=Date.now(),l=PS().filter(p=>(p.tp?.includes('Família')||p.tp?.includes('Amigos'))&&!fora.includes('p:'+p.id)).map(p=>{const r=rel(p),d=(t-(ultima(p.id)?.t||p.k))/DAY;return{p,m:r.m,d,f:(100-r.m)/50+Math.min(d,30)/15+r.g/100}}).filter(x=>x.m<=40||x.m<=60&&x.d>=5).sort((a,b)=>b.f-a.f);
-  return l.length?{k:'p:'+l[0].p.id,t:'Interagir: '+l[0].p.nome,ok:0}:null;
+  const t=Date.now(),l=PS().filter(p=>!fora.includes('p:'+p.id)).map(p=>{const r=rel(p),d=(t-(ultima(p.id)?.t||p.k))/DAY,forte=r.g>=60&&d>=4;return{p,m:r.m,d,forte,per:p.tp?.includes('Família')||p.tp?.includes('Amigos'),f:(100-r.m)/50+Math.min(d,30)/15+r.g/100+(forte?r.g/100:0)+Math.random()*.6}}).filter(x=>x.forte||x.per&&(x.m<=40||x.m<=60&&x.d>=5)).sort((a,b)=>b.f-a.f);
+  return l.length?{k:'p:'+l[0].p.id,t:'Interagir com '+l[0].p.nome,ok:0}:null;
 }
-function sorteia(fora,n){ // o que está mais baixo tem mais chance
-  const l=Object.keys(DES).filter(k=>!fora.includes(k)&&!(k=='intelecto'&&pausado())&&!(k=='espirito'&&!feAtiva())).filter(k=>!oc(k)).map(k=>({k,p:level(by[k])+Math.random()*.45})).sort((a,b)=>a.p-b.p).slice(0,n);
-  const o=l.map(({k})=>({k,t:sorte(DES[k]),ok:0})),di=n>1||Math.random()<.4?desejoI(fora):null;
-  if(di)o[o.length-1]=di; // um dos três vem dos interesses
-  const pe=n>1||Math.random()<.25?desejoP(fora):null;if(pe)o[0]=pe;return o; // e um, de alguém que está ficando distante
+const desejoH=fora=>{const l=hobs().filter(h=>!fora.includes('h:'+h));return l.length?(h=>({k:'h:'+h,t:'Fazer: '+h,ok:0}))(sorte(l)):null};
+// J().dr guarda os últimos textos sorteados: o que apareceu há pouco só volta quando as outras opções acabam
+const vistos=()=>J().dr||[],lembra=(j,l)=>{const t=l.map(w=>w.t);j.dr=[...(j.dr||[]).filter(x=>!t.includes(x)),...t].slice(-90)};
+const novoT=l=>{const v=vistos(),n=l.filter(t=>!v.includes(t));return n.length?sorte(n):[...l].sort((a,b)=>v.indexOf(a)-v.indexOf(b))[0]};
+const mist=l=>l.map(w=>[Math.random(),w]).sort((a,b)=>a[0]-b[0]).map(w=>w[1]);
+function sorteia(fora,n,velhos=[]){ // o que está mais baixo tem mais chance
+  const ev=[...fora,...velhos.map(w=>w.k)],ult=vistos().slice(-12),x=Math.random(),fs=n>1?mist([desejoP,desejoI,desejoH]).slice(0,n-1):x<.25?[desejoP]:x<.5?[desejoI]:x<.7?[desejoH]:[];
+  const o=fs.map(f=>{for(let i=0,w;i<6;i++){w=f(ev);if(!w)return null;if(!ult.includes(w.t))return w}return Math.random()<.35?f(ev):null}).filter(Boolean).slice(0,n);
+  const l=Object.keys(DES).filter(k=>!fora.includes(k)&&!(k=='intelecto'&&pausado())&&!(k=='espirito'&&!feAtiva())&&!oc(k)).map(k=>({k,p:level(by[k])*.6+Math.random()*.7+(ev.includes(k)?.6:0)+DES[k].filter(t=>ult.includes(t)).length*.25})).sort((a,b)=>a.p-b.p).slice(0,n-o.length);
+  o.push(...l.map(({k})=>({k,t:novoT(DES[k]),ok:0})));return mist(o);
 }
 const dHoje=()=>J().desejos[hoje()]||[];
 function drawDes(){
-  const l=dHoje(),f=l.filter(d=>d.ok).length;$('#deN').innerHTML=STAR+Math.max(0,estrelas());
-  $('#deS').textContent=!l.length?'Três vontades pequenas, sorteadas do que está mais baixo.':f==l.length?'Todos os desejos realizados. Que dia!':'Cada um vale '+est(BONUS)+'.';
-  $('#deL').innerHTML=l.map((d,i)=>`<li><button class="ck" data-i="${i}" aria-pressed="${!!d.ok}" aria-label="Realizei: ${esc(d.t)}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l5 5 9-11"/></svg></button><div class="ed"><b>${esc(d.t)}</b><span>${d.x?'🙏 Extra · ':''}${esc(origem(d.k))}</span></div>${d.ok?'':`<button class="x" data-r="${i}" aria-label="Trocar este desejo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></svg></button>`}</li>`).join('');
-  $('#deB').hidden=!!l.length;
+  const l=dHoje();let sobra=NDES-l.filter(d=>d.ok&&!d.x).length;const ve=l.map(d=>d.ok||d.x||sobra-->0),tot=ve.filter(Boolean).length,f=l.filter(d=>d.ok).length;$('#deN').innerHTML=STAR+Math.max(0,estrelas());
+  $('#deS').textContent=!l.length?'Três vontades pequenas: do que está mais baixo, dos seus interesses e hobbies e de quem você gosta.':f==tot?'Todos os desejos realizados. Que dia!':'Cada um vale '+est(BONUS)+'.';
+  $('#deL').innerHTML=l.map((d,i)=>!ve[i]?'':`<li><button class="ck" data-i="${i}" aria-pressed="${!!d.ok}" aria-label="Realizei: ${esc(d.t)}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l5 5 9-11"/></svg></button><div class="ed"><b>${esc(d.t)}</b><span>${d.x?'🙏 Extra · ':''}${esc(origem(d.k))}${d.s?'<br>Ideia: '+esc(d.s.toLowerCase()):''}</span></div>${d.ok?'':`<button class="x" data-r="${i}" aria-label="Trocar este desejo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></svg></button>`}</li>`).join('');
+  $('#deB').textContent=l.length?'🎲 Trocar todos':'Sortear desejos';$('#deB').hidden=f>0&&f==tot;
 }
-$('#deB').onclick=()=>{const l=sorteia([],3);edit('jogo',j=>{j.desejos[hoje()]=l})};
+$('#deB').onclick=()=>{ // troca todos de uma vez; os realizados ficam no lugar
+  const d=hoje(),a=dHoje().map(w=>({...w})),feitos=a.filter(w=>w.ok).map(w=>w.k),ve=a.filter(w=>!w.ok),ex=ve.find(w=>w.x),exn=ex&&(desejoI([...feitos,ex.k])||desejoI(feitos)||ex);
+  const q=sorteia([...feitos,...(exn?[exn.k]:[])],Math.max(0,NDES-a.filter(w=>w.ok&&!w.x).length),ve),nv=[...q],o=a.map(w=>w.ok?w:w.x?{...exn,x:1}:q.shift()||null).filter((w,i)=>w||a.slice(i).some(y=>y.ok||y.x)).map((w,i)=>w||a[i]);o.push(...q);
+  edit('jogo',j=>{j.desejos[d]=o;lembra(j,nv)});if(a.length)toast({text:'Desejos trocados',undo:()=>edit('jogo',j=>{j.desejos[d]=a})});
+};
 $('#deL').onclick=e=>{
   const b=e.target.closest('button');if(!b)return;const d=hoje(),i=+(b.dataset.i??b.dataset.r);
-  if(b.dataset.r!=null){const ex=dHoje()[i].x,n=ex?{...(desejoI(dHoje().map(x=>x.k))||desejoI([])||dHoje()[i]),x:1}:sorteia(dHoje().map(x=>x.k),1)[0];return edit('jogo',j=>{j.desejos[d][i]=n})}
+  if(b.dataset.r!=null){const ex=dHoje()[i].x,n=ex?{...(desejoI(dHoje().map(x=>x.k))||desejoI([])||dHoje()[i]),x:1}:sorteia(dHoje().map(x=>x.k),1,[dHoje()[i]])[0]||dHoje()[i];return edit('jogo',j=>{j.desejos[d][i]=n;lembra(j,[n])})}
   if(dHoje()[i].k.startsWith('p:')){const w=dHoje()[i],id=w.k.slice(2);if(w.ok)return desInter(w,i);if(PS().some(p=>p.id==id))return interage(id,1,'Desejo do dia')}
-  const ok=!dHoje()[i].ok;edit('jogo',j=>{j.desejos[d][i].ok=ok?1:0});const w=dHoje()[i],lz=/^(i:|diversao$)/.test(w.k),ci='des-'+d+'-'+i;if(lz)ok?poeC(ci,d,w.t):tiraC(ci,d);if(ok)toast({text:'Desejo realizado! +'+est(BONUS)+(lz?' e +2 🎉':''),undo:()=>{edit('jogo',j=>{j.desejos[d][i].ok=0});if(lz)tiraC(ci,d)}});
+  const w0=dHoje()[i],e0=estDes(dHoje()),lz=/^(i:|h:|diversao$)/.test(w0.k),ci='des-'+d+'-'+i,vira=ok=>{edit('jogo',j=>{j.desejos[d][i].ok=ok?1:0});if(lz)ok?poeC(ci,d,w0.t):tiraC(ci,d);if(w0.k.startsWith('i:'))marcaI(w0.k.slice(2),i,ok)};
+  const ok=!w0.ok;vira(ok);if(ok){const g=estDes(dHoje())-e0;toast({text:'Desejo realizado!'+(g?' +'+est(g):'')+(lz?(g?' e':'')+' +2 🎉':''),undo:()=>vira(false)})}
+};
+
+/* ---------- cautela: o que evitar hoje, a partir dos registros, mais lembretes de autocuidado ---------- */
+const CAU=[ // lembretes gerais: [chave, evite, dica]
+ ['comp','se comparar com os outros nas redes','Você vê o palco deles e os seus bastidores.'],['sim','dizer sim querendo dizer não','“Vou ver e te aviso” também é resposta.'],['perf','cobrar perfeição de si','Feito e bom já vale. Dá para melhorar depois.'],['pausa','deixar a pausa para depois','Cinco minutos longe da tela já ajudam.'],['remoer','remoer uma conversa que já passou','Escreva o que ficou preso e feche o caderno.'],['peso','carregar tudo sozinha','Escolha uma coisa para dividir ou pedir ajuda.'],['cel','levar o celular para a cama','Deixe carregando longe do travesseiro.'],['sent','ficar horas sem levantar','Levante, ande e solte os ombros.'],['noti','começar o dia pelas notícias','Primeiro água, luz e algo seu.'],['dura','falar consigo com dureza','Fale como falaria com alguém que você ama.'],['pressa','fazer tudo com pressa','Escolha as três coisas que importam hoje.'],['guard','engolir o que está sentindo','Diga em uma frase, nem que seja só no papel.'],['multi','fazer várias coisas ao mesmo tempo','Uma aba, uma tarefa, 25 minutos.'],['culpa','sentir culpa por descansar','Descanso faz parte do trabalho.']];
+const semt=t=>{let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return(h^h>>>16)>>>0};
+function cautelas(){ // [{k, t, pq}] em ordem de importância
+  const o=[],t=Date.now(),h=hoje(),hr=new Date().getHours(),s=S(),add=(k,x,pq)=>o.push({k,t:x,pq}),u=sonos().find(x=>!x.c),dorm=u&&t-u.b<16*H?(u.b-u.a)/MIN:null,sv=temS()?saudeV():1;
+  if(sv<1)add('corpo',sv<.6?'se cobrar enquanto o corpo se recupera':'forçar o ritmo com o corpo pedindo calma','Você marcou: '+nomeS(estado(h))+'. Descanse e, se piorar ou não passar, procure atendimento.');
+  if(dorm!=null&&dorm<330)add('sono','dirigir com sono e decidir coisas grandes hoje','Você dormiu só '+hm(dorm)+'. O que puder, deixe para amanhã.');
+  const cf=cafes().filter(c=>day(c.t)==h),mg=cf.reduce((a,c)=>a+(CAF[c.k]?.[1]||0),0);
+  if(mg>=300)add('cafe','tomar mais cafeína hoje',`Já foram uns ${mg} mg. Para adultos, o limite mais recomendado é 400 mg por dia.`);else if(hr>=15&&hr<23&&cafes().some(c=>t-c.t<14*DAY))add('cafe','café e energético a partir de agora','A cafeína fica horas no corpo e atrapalha o sono.');
+  if(s.at.fome&&!s.sl&&!oc('fome')&&level(by.fome)<=.12)add('fome','ficar mais tempo sem comer','A barra Fome está no fim. Pare um pouco e coma com calma.');
+  const hu=all('humor').sort((a,b)=>b.t-a.t)[0];if(hu&&t-hu.t<2*DAY&&+hu.h<=1)add('humor','se isolar no dia difícil','Fale com alguém de confiança. Se o peso durar, um profissional pode ajudar.');
+  if(all('coisas').some(x=>x.d==h&&/^(raiva|estresse)$/.test(x.k)))add('quente','responder de cabeça quente','Espere 20 minutos antes de mandar a mensagem.');
+  const br=PS().map(p=>({p,u:ultima(p.id),r:rel(p)})).find(x=>x.u&&x.u.v<0&&t-x.u.t<3*DAY);if(br)add('p-'+br.p.id,'discutir com '+br.p.nome+' de cabeça quente','A última interação foi ruim. Escolha um momento calmo para conversar.');
+  const nf_=oc('financas')?null:nivFin(),mp=h.slice(0,7);if(nf_!=null&&nf_<=.35)add('impulso','comprar por impulso','Os Simelons estão apertados. Espere 24 horas antes de decidir.');if(!oc('financas')&&Math.max(pesaM(mp).p,pesaM(maisM(mp,1)).p)>=.3)add('parc','parcelar mais uma compra','As parcelas já levam 30% ou mais da sua renda do mês.');
+  const em=estMin(h);if(em>=240)add('estudo','emendar mais estudo sem pausa','Já foram '+hm(em)+' hoje. A pausa ajuda a fixar.');
+  const fi=(d)=>movs().filter(m=>m.d==d&&raios(m)>=12).length;if(fi(ontem())&&fi(soma(h,-2))&&(fi(h)||fi(soma(h,-3))))add('treino','mais um treino pesado sem descanso','Foram três dias fortes seguidos. O corpo se recupera no intervalo.');
+  const pe=tarefas(h).filter(x=>!feitas(h).includes(x.id)).length;if(pe>=6)add('agenda','aceitar mais um compromisso hoje',`Ainda há ${pe} tarefas esperando.`);
+  if(all('agua').some(a=>Object.keys(a).length)&&hr>=12&&!oc('agua')&&pace()-level(by.agua)>.35)add('agua','esquecer da água','Você está abaixo do ritmo do dia. Comece por um copo.');
+  const ui=inter()[0];if(PS().length&&ui&&t-ui.t>5*DAY)add('isola','passar mais um dia sem falar com ninguém','Uma mensagem curta já aproxima.');
+  if(hr>=22||hr<4)add('tela','rolar a tela na cama','Deixe o celular longe e diminua a luz.');
+  return o;
+}
+const cuH=()=>J().cuid?.[hoje()]||{ok:[],nao:[]};
+function cauHoje(){ // até 3: no máximo 2 dos registros, 1 do que você não gosta, e o resto são lembretes
+  const h=hoje(),{ok,nao,s:sd=0,ev=[]}=cuH(),fora=[...ok.map(x=>x.k),...nao,...ev],l=cautelas().filter(x=>!fora.includes(x.k)),n=Math.max(0,3-ok.length),ng=(P().nao||[]).map(x=>({k:'n-'+x,t:x,pq:'Está em “Coisas que não gosto”. Se der, poupe-se hoje.',cru:1})),ord=q=>q.map(x=>[semt(x.k+h+(sd||'')),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),v=(sd?ord(l):l).slice(0,sd?1:2); // ao sortear, vem 1 dos registros e o resto dos lembretes
+  if(!ok.some(x=>x.k.startsWith('n-'))&&!nao.some(k=>k.startsWith('n-')))v.push(...ord(ng.filter(x=>!ev.includes(x.k))).slice(0,1));
+  v.push(...ord(CAU.map(([k,t,pq])=>({k:'g-'+k,t,pq}))).filter(x=>!fora.includes(x.k)));return{ok,v:v.slice(0,n)};
+}
+const mudaC=fn=>{const d=hoje();edit('jogo',j=>{const q=j.cuid||{},c={ok:[],nao:[],...(q[d]||{})};fn(c);const v=soma(d,-7);j.cuid=Object.fromEntries(Object.entries({...q,[d]:c}).filter(([k,x])=>k>=v||x.n||x.ok?.length).map(([k,x])=>[k,k<v?{n:x.n||Math.min(3,x.ok.length)}:x]))})};
+$('#cauB').onclick=()=>{const a=JSON.parse(JSON.stringify(J().cuid||{})),k=cauHoje().v.map(x=>x.k);mudaC(c=>{c.s=(+c.s||0)+1;c.ev=k});toast({text:'Cuidados trocados',undo:()=>edit('jogo',j=>{j.cuid=a})})};
+const evT=x=>x.cru?'Evite: '+x.t:'Evite '+gx(x.t);
+function drawCau(){
+  const b=$('#cau');b.hidden=oc('cautela')||!!S().sl;if(b.hidden)return;const{ok,v}=cauHoje();$('#cauB').hidden=!v.length;
+  $('#cauL').innerHTML=[...v,...ok.map(x=>({...x,f:1}))].map(x=>`<li><button class="ck" data-k="${esc(x.k)}" aria-pressed="${!!x.f}" aria-label="Consegui: ${esc(evT(x))}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l5 5 9-11"/></svg></button><div class="ed"><b>${esc(evT(x))}</b>${x.pq&&!x.f?`<span>${esc(gx(x.pq))}</span>`:''}</div>${x.f?'':`<button class="x" data-n="${esc(x.k)}" aria-label="Hoje não: ${esc(evT(x))}">${X}</button>`}</li>`).join('');
+}
+$('#cauL').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;const d=hoje(),a=JSON.parse(JSON.stringify(J().cuid||{})),k=b.dataset.k||b.dataset.n,x=cauHoje().v.find(y=>y.k==k),muda=mudaC,vol=()=>edit('jogo',j=>{j.cuid=a});
+  if(b.dataset.n){muda(c=>{c.nao.push(k)});return toast({text:'Tudo bem, troquei por outro cuidado',undo:vol})}
+  if(b.getAttribute('aria-pressed')=='true')return muda(c=>{c.ok=c.ok.filter(y=>y.k!=k)});
+  if(x){muda(c=>{c.ok.push({k,t:x.t,...(x.cru?{cru:1}:{})})});toast({text:'Você se cuidou! +1 🙂',undo:vol})}
 };
 
 /* ---------- emoções com motivo ---------- */
@@ -1777,7 +1848,7 @@ function emocoes(){
   if(W().itens.length&&satW()>=.8)add(1,'Feliz no trabalho','satisfação alta');else if(W().itens.length&&satW()<=.25)add(-1,'Frustrada no trabalho','satisfação baixa');
   if(din().length&&nivFin()<=.2)add(-1,'Preocupada com dinheiro','Simelons apertados');
   const sd_=PS().map(p=>({p,u:ultima(p.id)})).filter(x=>x.u&&t-x.u.t>21*DAY&&rel(x.p).g>=70)[0];if(sd_)add(0,'Com saudade',sd_.p.nome+': '+ago(sd_.u.t)+' sem contato');
-  if(dHoje().length&&dHoje().every(d=>d.ok))add(1,'Radiante','realizou os desejos do dia');
+  if(dHoje().filter(d=>d.ok).length>=PAGOS)add(1,'Radiante','realizou os desejos do dia');
   return e;
 }
 function drawEmo(){const e=emocoes();$('#emo').innerHTML=(descA()?'<button class="em" id="dsC"><b>🌙 Descansando</b><span>modo descanso ligado</span></button>':'')+fogoChip()+e.slice(0,8).map(x=>`<div class="em ${x.c>0?'bom':x.c<0?'mau':''}"><b>${esc(gx(x.n))}</b><span>${esc(x.pq||'')}</span></div>`).join('');$('#emo').hidden=!e.length&&!FG().rec&&!descA()}
@@ -1803,7 +1874,7 @@ function travaP(p){ // férias: 1 ano de trabalho, e 1 ano entre uma e outra
   const u=J().compras.filter(c=>c.pid==p.id).map(c=>day(+c.t)).sort().at(-1),i=W().itens.map(j=>j.ini).filter(Boolean).sort()[0],a=u&&(!i||u>i)?u:i;
   if(!a)return'Diga em Trabalho desde quando você trabalha';const l=new Date(a+'T12:00');l.setFullYear(l.getFullYear()+1);const f=dif(hoje(),day(l));return f>0?`Libera em ${dm(day(l))}/${l.getFullYear()}, com 1 ano de trabalho`:'';
 }
-function ritmoE(ate=hoje()){const ds=semD(ate),f=FG();let a=ganhos().filter(g=>ds.includes(g.d)).reduce((x,g)=>x+g.p,0)+ds.reduce((x,d)=>x+(J().desejos[d]||[]).filter(w=>w.ok).length*BONUS,0)+estX(indice(ds).v)+holer().filter(h=>ds.includes(h.f)).reduce((x,h)=>x+h.e,0);for(const d of ds)if(f.ult&&d<=f.ult&&dif(d,f.ult)<f.n)a+=premioF(f.n-dif(d,f.ult));
+function ritmoE(ate=hoje()){const ds=semD(ate),f=FG();let a=ganhos().filter(g=>ds.includes(g.d)).reduce((x,g)=>x+g.p,0)+ds.reduce((x,d)=>x+estDes(J().desejos[d]||[]),0)+estX(indice(ds).v)+holer().filter(h=>ds.includes(h.f)).reduce((x,h)=>x+h.e,0);for(const d of ds)if(f.ult&&d<=f.ult&&dif(d,f.ult)<f.n)a+=premioF(f.n-dif(d,f.ult));
   a+=seqO().est.filter(d=>ds.includes(d)).length;
   {const e=estrL(),pe=penas(),q=new Set(quits().map(x=>x.id));LV().forEach(x=>{if(e[x.id]&&ds.includes(x.fim))a+=e[x.id]});CC().compras.forEach(x=>{if(!q.has(x.id)&&ds.includes(x.d))a-=pe[x.id]||0});confs().forEach(c=>{if(String(c.id).startsWith('qt-')&&ds.includes(c.d)){const x=CC().compras.find(x=>'qt-'+x.id==c.id);if(x)a+=bonQ(x)}})}
   return a}
@@ -1845,10 +1916,11 @@ $('#pcform').onsubmit=e=>{e.preventDefault();const p=premI(arg),v=money($('#pcV'
 
 /* ---------- skills ---------- */
 const K_=()=>doc('skills').itens;
-const nivK=k=>clamp((+k.base||0)+k.subs.reduce((a,s)=>a+ +s.n/5,0),0,10); // cada subhabilidade vale até 2 quadradinhos
+const mxS=s=>+s.mx||2,nivK=k=>clamp((+k.base||0)+k.subs.reduce((a,s)=>a+ +s.n/10*mxS(s),0),0,10); // cada subhabilidade vale até mx quadradinhos (2, se você não mudar)
+const qdN=v=>dec(v,v%1?1:0)+(v<2?' quadradinho':' quadradinhos');
 const quad=(v,max=10)=>`<span class="qd" role="img" aria-label="Nível ${dec(v,v%1?1:0)} de ${max}">${Array.from({length:max},(_,i)=>`<i style="--p:${clamp(v-i,0,1)*100}%"></i>`).join('')}</span>`;
 let aberta=null;
-const cartaoK=k=>{const v=nivK(k),on=aberta==k.id;return`<div class="box sk"><button class="ed" data-ab="${esc(k.id)}" aria-expanded="${on}"><b>${esc(k.nome)}</b><span>Nível ${dec(v,v%1?1:0)}${k.subs.length?' · '+k.subs.length+(k.subs.length==1?' subhabilidade':' subhabilidades'):''}</span></button><div class="qr"><button class="pm" data-k="${esc(k.id)}" data-v="-1" aria-label="Diminuir ${esc(k.nome)}" ${+k.base>0?'':'disabled'}>−</button>${quad(v)}<button class="pm" data-k="${esc(k.id)}" data-v="1" aria-label="Aumentar ${esc(k.nome)}" ${v<10?'':'disabled'}>+</button></div>${on?`<ul class="list">${k.subs.map(s=>`<li class="su"><div class="bh"><button class="ed" data-k="${esc(k.id)}" data-s="${esc(s.id)}"><b>${esc(s.nome)}</b>${s.nota?`<span>${esc(s.nota)}</span>`:''}</button><output>${+s.n}/10</output></div><input type="range" class="rg az" min="0" max="10" step="1" value="${+s.n}" style="--v:${s.n*10}%" data-k="${esc(k.id)}" data-s="${esc(s.id)}" aria-label="Nível de ${esc(s.nome)}"></li>`).join('')||'<li class="none">Anote o que você já sabe fazer: cada coisa vira uma subhabilidade com nível próprio.</li>'}</ul><div class="sb2"><button class="sb" data-ns="${esc(k.id)}">Nova subhabilidade</button><button class="sb" data-ek="${esc(k.id)}">Editar skill</button></div>`:''}</div>`};
+const cartaoK=k=>{const v=nivK(k),on=aberta==k.id;return`<div class="box sk"><button class="ed" data-ab="${esc(k.id)}" aria-expanded="${on}"><b>${esc(k.nome)}</b><span>Nível ${dec(v,v%1?1:0)}${k.subs.length?' · '+k.subs.length+(k.subs.length==1?' subhabilidade':' subhabilidades'):''}</span></button><div class="qr"><button class="pm" data-k="${esc(k.id)}" data-v="-1" aria-label="Diminuir ${esc(k.nome)}" ${+k.base>0?'':'disabled'}>−</button>${quad(v)}<button class="pm" data-k="${esc(k.id)}" data-v="1" aria-label="Aumentar ${esc(k.nome)}" ${v<10?'':'disabled'}>+</button></div>${on?`<ul class="list">${k.subs.map(s=>`<li class="su"><div class="bh"><button class="ed" data-k="${esc(k.id)}" data-s="${esc(s.id)}"><b>${esc(s.nome)}</b>${s.nota?`<span>${esc(s.nota)}</span>`:''}<span>Vale até ${qdN(mxS(s))} · <u>editar</u></span></button><output>${+s.n}/10</output></div><input type="range" class="rg az" min="0" max="10" step="1" value="${+s.n}" style="--v:${s.n*10}%" data-k="${esc(k.id)}" data-s="${esc(s.id)}" aria-label="Nível de ${esc(s.nome)}"></li>`).join('')||'<li class="none">Anote o que você já sabe fazer: cada coisa vira uma subhabilidade com nível próprio.</li>'}</ul><div class="sb2"><button class="sb" data-ns="${esc(k.id)}">Nova subhabilidade</button><button class="sb" data-ek="${esc(k.id)}">Editar skill</button></div>`:''}</div>`};
 const temaK=k=>temas().find(t=>t.id==k.tema);
 function drawSkills(){
   const l=K_(),g=[...temas(),{id:null,nome:'Sem tema'}].map(t=>({t,ks:l.filter(k=>(temaK(k)?.id??null)==t.id).sort((a,b)=>nivK(b)-nivK(a))})).filter(x=>x.ks.length);
@@ -1863,9 +1935,11 @@ $('#skL').onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=b.
 $('#skL').addEventListener('input',e=>{const t=e.target;t.style.setProperty('--v',t.value*10+'%');t.closest('.su').querySelector('output').textContent=t.value+'/10'});
 $('#skL').addEventListener('change',e=>{const s=e.target.dataset,v=+e.target.value,k0=K_().find(k=>k.id==s.k),a=Math.floor(nivK(k0));eSk(s.k,k=>{k.subs.find(x=>x.id==s.s).n=v});const n=Math.floor(nivK(K_().find(k=>k.id==s.k)));if(n>a)toast({text:k0.nome+' subiu para o nível '+n+'!'})});
 press($('#skT'),0);
-function openSk(k,s,sub,tm){const a=K_().find(x=>x.id==k),b=a?.subs.find(x=>x.id==s),o=sub?b:a;$('#skq').textContent=sub?(b?'Editar subhabilidade':'Nova em '+a.nome):a?'Editar skill':'Nova skill';$('#skn').value=o?.nome||'';$('#skN').hidden=!sub;$('#skTb').hidden=!!sub;if(!sub)chip($('#skT'),[...temas(),...sugT()].map(t=>[t.id,t.nome]),a?.tema||tm||'');$('#sknota').value=b?.nota||'';$('#skdel').hidden=!o;$('#skerr').textContent='';show('dsk',{k,s,sub:!!sub})}
-$('#skform').onsubmit=e=>{e.preventDefault();const nome=$('#skn').value.trim().slice(0,60),nota=$('#sknota').value.trim().slice(0,300),{k,s,sub}=arg,tema=sel($('#skT'))[0]||null;if(!nome)return $('#skerr').textContent='Dê um nome.';if(!sub&&!tema)return $('#skerr').textContent='Escolha o tema desta skill.';if(tema&&!temas().some(t=>t.id==tema))eI(tema,()=>{});
-  if(sub)eSk(k,q=>{const b=q.subs.find(x=>x.id==s);if(b)Object.assign(b,{nome,nota});else q.subs.push({id:uid(),nome,nota,n:1})});else if(k)eSk(k,q=>{q.nome=nome;q.tema=tema});else{const id=uid();aberta=id;edit('skills',d=>{d.itens.push({id,nome,tema,base:0,subs:[]})})}$('#dsk').close()};
+function openSk(k,s,sub,tm){const a=K_().find(x=>x.id==k),b=a?.subs.find(x=>x.id==s),o=sub?b:a;$('#skq').textContent=sub?(b?'Editar subhabilidade':'Nova em '+a.nome):a?'Editar skill':'Nova skill';$('#skn').value=o?.nome||'';$('#skN').hidden=!sub;$('#skTb').hidden=!!sub;if(!sub)chip($('#skT'),[...temas(),...sugT()].map(t=>[t.id,t.nome]),a?.tema||tm||'');$('#sknota').value=b?.nota||'';$('#skMb').hidden=!sub;$('#skM').value=b?mxS(b):2;skMo();$('#skdel').hidden=!o;$('#skerr').textContent='';show('dsk',{k,s,sub:!!sub})}
+function skMo(){const v=+$('#skM').value;$('#skM').style.setProperty('--v',(v-.5)/9.5*100+'%');$('#skMo').textContent=qdN(v)}
+$('#skM').oninput=skMo;
+$('#skform').onsubmit=e=>{e.preventDefault();const nome=$('#skn').value.trim().slice(0,60),nota=$('#sknota').value.trim().slice(0,300),{k,s,sub}=arg,mx=clamp(+$('#skM').value||2,.5,10),tema=sel($('#skT'))[0]||null;if(!nome)return $('#skerr').textContent='Dê um nome.';if(!sub&&!tema)return $('#skerr').textContent='Escolha o tema desta skill.';if(tema&&!temas().some(t=>t.id==tema))eI(tema,()=>{});
+  if(sub)eSk(k,q=>{const b=q.subs.find(x=>x.id==s);if(b)Object.assign(b,{nome,nota,mx});else q.subs.push({id:uid(),nome,nota,n:1,mx})});else if(k)eSk(k,q=>{q.nome=nome;q.tema=tema});else{const id=uid();aberta=id;edit('skills',d=>{d.itens.push({id,nome,tema,base:0,subs:[]})})}$('#dsk').close()};
 $('#skdel').onclick=()=>{const{k,s,sub}=arg,a=JSON.parse(JSON.stringify(K_()));$('#dsk').close();if(sub)eSk(k,q=>{q.subs=q.subs.filter(x=>x.id!=s)});else edit('skills',d=>{d.itens=d.itens.filter(x=>x.id!=k)});toast({text:'Apagada',undo:()=>edit('skills',d=>{d.itens=a})})};
 
 /* ---------- cochilo, cafeína e Zzz ---------- */
@@ -1929,24 +2003,50 @@ function drawResumo(){
 }
 $('#rsP').onclick=()=>{sw++;draw()};$('#rsN').onclick=()=>{sw=Math.max(0,sw-1);draw()};
 
+/* ========== fotos: guarda a imagem inteira, reduzida, e o enquadramento (x%, y%, zoom) à parte ========== */
+const FOK=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;
+const eqF=f=>{const[x,y,z]=Array.isArray(f?.eq)?f.eq.map(Number):[50,50,1];return[clamp(isFinite(x)?x:50,0,100),clamp(isFinite(y)?y:50,0,100),clamp(z||1,1,4)]};
+const cssF=([x,y,z])=>`object-position:${x}% ${y}%;transform-origin:${x}% ${y}%;transform:scale(${z})`;
+const imgF=(f,alt='')=>f&&FOK.test(f.src||'')?`<img src="${f.src}" alt="${esc(alt)}" style="${cssF(eqF(f))}">`:'';
+async function reduz(f,q){const im=new Image(),u=URL.createObjectURL(f);try{im.src=u;await im.decode();const e=Math.min(1,q/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.naturalWidth*e));c.height=Math.max(1,Math.round(im.naturalHeight*e));const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8)}finally{URL.revokeObjectURL(u)}}
+let vF=null; // foto aberta: {nome, get, salva(eq), troca()}
+function verF(o){const f=o.get();if(!FOK.test(f?.src||''))return false;vF=o;$('#ftQ').textContent=o.nome;$('#ftI').innerHTML=`<img src="${f.src}" alt="Foto de ${esc(o.nome)}">`;$('#dft').showModal();return true}
+$('#ftE').onclick=()=>{const o=vF;$('#dft').close();enquadra(o.get(),o.salva)};
+$('#ftT').onclick=()=>{const o=vF;$('#dft').close();o.troca()};
+let eq=[50,50,1],eqOk=null;const eqD=new Map();let pin=0;
+const pintaQ=()=>{const i=$('#eqI img');if(i)i.style.cssText=cssF(eq);$('#eqZ').value=eq[2];$('#eqZ').style.setProperty('--v',(eq[2]-1)/3*100+'%')};
+function enquadra(f,fim){eq=eqF(f);eqOk=fim;eqD.clear();$('#eqI').innerHTML=`<img src="${f.src}" alt="" draggable="false">`;pintaQ();$('#denq').showModal()}
+function moveQ(dx,dy){const i=$('#eqI img'),b=$('#eqI').clientWidth,a=i.naturalWidth/i.naturalHeight||1,w=b*Math.max(1,a)*eq[2]-b,h=b*Math.max(1,1/a)*eq[2]-b;if(w>1)eq[0]=clamp(eq[0]-dx/w*100,0,100);if(h>1)eq[1]=clamp(eq[1]-dy/h*100,0,100);pintaQ()}
+const longe=()=>{const[a,b]=[...eqD.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+$('#eqI').onpointerdown=e=>{e.preventDefault();$('#eqI').setPointerCapture(e.pointerId);eqD.set(e.pointerId,{x:e.clientX,y:e.clientY});if(eqD.size==2)pin=longe()/eq[2];$('#eqI').focus()};
+$('#eqI').onpointermove=e=>{const p=eqD.get(e.pointerId);if(!p)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;if(eqD.size==2&&pin){eq[2]=clamp(longe()/pin,1,4);pintaQ()}else if(eqD.size==1)moveQ(dx,dy)};
+$('#eqI').onpointerup=$('#eqI').onpointercancel=e=>{eqD.delete(e.pointerId)};
+$('#eqI').onkeydown=e=>{const k={ArrowLeft:[12,0],ArrowRight:[-12,0],ArrowUp:[0,12],ArrowDown:[0,-12]}[e.key];if(k){e.preventDefault();moveQ(...k)}};
+$('#eqZ').oninput=e=>{eq[2]=+e.target.value;pintaQ()};$('#eqC').onclick=()=>{eq=[50,50,1];pintaQ()};
+$('#eqS').onclick=()=>{$('#denq').close();eqOk?.(eq.map((v,i)=>Math.round(v*(i==2?100:10))/(i==2?100:10)))};
+
 /* ========== Perfil ========== */
-const LISTAS=[['gosto','Coisas que gosto','Café com pão de queijo'],['nao','Coisas que não gosto','Fila'],['hob','Hobbies','Colecionar selos'],['fra','Frases','Uma frase que te representa']];
-$('#pfL').innerHTML=LISTAS.map(([k,n,p])=>`<div class="box"><h2>${n}</h2><div class="${k=='fra'?'frs':'chips tg'}" id="pl-${k}"></div><form class="add" data-k="${k}"><input id="pi-${k}" maxlength="${k=='fra'?200:60}" autocomplete="off" placeholder="${p}" aria-label="Adicionar em ${n}"><button class="sb">Adicionar</button></form></div>`).join('');
+const LISTAS=[['gosto','Coisas que gosto','Café com pão de queijo'],['nao','Coisas que não gosto','Fila'],['hob','Hobbies','Crochê; xadrez; trilha'],['fra','Frases','Uma frase que te representa']];
+$('#pfL').innerHTML=LISTAS.map(([k,n,p])=>`<div class="box"><h2>${n}</h2><div class="${k=='fra'?'frs':'chips tg'}" id="pl-${k}"></div><form class="add" data-k="${k}"><input id="pi-${k}" maxlength="${k=='fra'?200:k=='hob'?300:60}" autocomplete="off" placeholder="${p}" aria-label="Adicionar em ${n}"><button class="sb">Adicionar</button></form>${k=='hob'?'<p class="key">Separe com ponto e vírgula para pôr vários. Eles viram desejos do dia.</p>':''}</div>`).join('');
+// cada hobby separado por ; é um item
+const sepH=t=>String(t).split(';').map(x=>x.trim().slice(0,60)).filter(Boolean),unicos=l=>l.filter((x,i)=>l.findIndex(y=>y.toLowerCase()==x.toLowerCase())==i);
+const hobs=()=>unicos((P().hob||[]).flatMap(sepH)),listaP=k=>k=='hob'?hobs():P()[k]||[];
 function drawPerfil(){
-  const f=doc('foto').src;$('#pfF').innerHTML=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(f||'')?`<img src="${f}" alt="Sua foto">`:'<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9" fill="#fff"/><path d="M7 44c1-11 8-15 17-15s16 4 17 15z" fill="#fff"/></svg>';$('#pfX').hidden=!f;
+  const f=doc('foto').src;$('#pfF').innerHTML=imgF(doc('foto'),'Sua foto')||'<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9" fill="#fff"/><path d="M7 44c1-11 8-15 17-15s16 4 17 15z" fill="#fff"/></svg>';$('#pfI').setAttribute('aria-label',f?'Ver sua foto':'Escolher foto');$('#pfX').hidden=!f;
   $('#pfN').textContent=P().nome||'Seu perfil';const g=gema();$('#pfG').innerHTML=cristal(g.c);$('#pfE').innerHTML=STAR+est(Math.max(0,estrelas()));
   if(document.activeElement!=$('#cnome'))$('#cnome').value=P().nome||'';
-  for(const[k]of LISTAS)$('#pl-'+k).innerHTML=(P()[k]||[]).map((t,i)=>`<span>${esc(t)}<button data-k="${k}" data-i="${i}" aria-label="Remover ${esc(t)}">${X}</button></span>`).join('');
-  drawFogo();drawRadio();
+  for(const[k]of LISTAS)$('#pl-'+k).innerHTML=listaP(k).map((t,i)=>`<span>${esc(t)}<button data-k="${k}" data-i="${i}" aria-label="Remover ${esc(t)}">${X}</button></span>`).join('');
+  drawFogo();drawRadio();drawEmP();
 }
-$('#pfL').addEventListener('submit',e=>{e.preventDefault();const k=e.target.dataset.k,i=$('#pi-'+k),t=i.value.trim().slice(0,200);if(!t)return;i.value='';edit('perfil',p=>{p[k]=[...(p[k]||[]),t].slice(-60)})});
-$('#pfL').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const{k,i}=b.dataset,a=[...P()[k]];edit('perfil',p=>{p[k]=p[k].filter((_,j)=>j!=i)});toast({text:'Removido',undo:()=>edit('perfil',p=>{p[k]=a})})});
-async function quadrada(f,q){const im=new Image(),u=URL.createObjectURL(f);try{im.src=u;await im.decode();const n=Math.min(im.naturalWidth,im.naturalHeight),c=document.createElement('canvas');c.width=c.height=q;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,q,q);x.drawImage(im,(im.naturalWidth-n)/2,(im.naturalHeight-n)/2,n,n,0,0,q,q);return c.toDataURL('image/jpeg',.82)}finally{URL.revokeObjectURL(u)}}
+$('#pfL').addEventListener('submit',e=>{e.preventDefault();const k=e.target.dataset.k,i=$('#pi-'+k),i_=i.value,t=i.value.trim().slice(0,200);if(!t)return;i.value='';edit('perfil',p=>{p[k]=(k=='hob'?unicos([...hobs(),...sepH(i_)]):[...(p[k]||[]),t]).slice(-60)})});
+$('#pfL').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const{k,i}=b.dataset,a=[...P()[k]],l=listaP(k);edit('perfil',p=>{p[k]=l.filter((_,j)=>j!=i)});toast({text:'Removido',undo:()=>edit('perfil',p=>{p[k]=a})})});
+let trocaF=false;const fotoEu={nome:'Sua foto',get:()=>doc('foto'),salva:v=>edit('foto',d=>{d.eq=v}),troca:()=>{trocaF=true;$('#pfI').click()}};
+$('#pfI').onclick=e=>{if(!trocaF&&doc('foto').src&&verF(fotoEu))e.preventDefault();trocaF=false}; // com foto, o toque abre maior
 $('#pfI').onchange=async e=>{ // reduz antes de guardar
   const f=e.target.files[0];e.target.value='';if(!f)return;
-  try{const s=await quadrada(f,320);edit('foto',d=>{d.src=s});$('#pfS').textContent=''}catch{$('#pfS').textContent='Não consegui abrir essa imagem. Tente uma foto em JPG ou PNG.'}
+  try{const s=await reduz(f,640);edit('foto',d=>{d.src=s;delete d.eq});$('#pfS').textContent='';enquadra(doc('foto'),fotoEu.salva)}catch{$('#pfS').textContent='Não consegui abrir essa imagem. Tente uma foto em JPG ou PNG.'}
 };
-$('#pfX').onclick=()=>{const s=doc('foto').src;edit('foto',d=>{delete d.src});toast({text:'Foto removida',undo:()=>edit('foto',d=>{d.src=s})})};
+$('#pfX').onclick=()=>{const{src:s,eq:q}=doc('foto');edit('foto',d=>{delete d.src;delete d.eq});toast({text:'Foto removida',undo:()=>edit('foto',d=>{d.src=s;if(q)d.eq=q})})};
 
 const trato=e=>{const b=e.target.closest('button');if(b)edit('perfil',p=>{p.trato=b.dataset.v})};$('#trB').onclick=trato;
 /* ---------- rádio: os MP3 ficam só neste aparelho ---------- */
@@ -2010,7 +2110,8 @@ const apertos=()=>all('inter').map(x=>({d:day(x.t),p:+x.v}));
 const saldoA=n=>apertos().filter(a=>idade(a.d)<n).reduce((a,x)=>a+x.p,0);
 const efSocial=()=>.3*curva(apertos(),6,4); // até 30% para cima ou para baixo
 const eP=(id,fn)=>edit('pessoas',d=>{const p=d.itens.find(x=>x.id==id);if(p)fn(p)});
-const fotoP=p=>{const s=doc('fp-'+p.id).src;return/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(s||'')?`<img src="${s}" alt="">`:ePet(p)?pata:cristalB};
+const fotoP=p=>imgF(doc('fp-'+p.id))||(ePet(p)?pata:cristalB);
+const verP=id=>{const p=PS().find(x=>x.id==id);return!!p&&verF({nome:p.nome,get:()=>doc('fp-'+id),salva:v=>{edit('fp-'+id,d=>{d.eq=v});if($('#dpv').open)drawPv()},troca:()=>{$('#dpv').close();openPe(id)}})};
 const tiposP=p=>(p.tp||[]).map(t=>t=='Outro'&&p.outro?p.outro:t).join(', ');
 const ultima=id=>inter().find(x=>x.p==id);
 const contato=id=>{const u=ultima(id);return u?(ago(u.t)=='agora'?'Contato agora':'Contato há '+ago(u.t)):'Sem interações ainda'};
@@ -2019,8 +2120,8 @@ function desInter(w,i){const id=w.k.slice(2),d=hoje(),x=(D[mon(d)]?.inter||[]).f
 function interage(id,v,n=''){
   const t=Date.now(),p=PS().find(x=>x.id==id),a=JSON.parse(JSON.stringify(p)),x={id:uid(),t,p:id,v,n},m=mon(day(t));
   eP(id,q=>{const r=rel(q,t);q.m=clamp(r.m+v*PASSO,0,100);q.g=r.g;q.z=r.z;q.k=t});edit(m,d=>{d.inter.push(x)});
-  const dh=hoje(),wi=v>0?dHoje().findIndex(w=>w.k=='p:'+id&&!w.ok):-1;if(wi>=0)edit('jogo',j=>{Object.assign(j.desejos[dh][wi],{ok:1,it:x.id})}); // interagir realiza o desejo do dia
-  toast({text:`${v>0?'+1':'−1'} aperto de mão com ${p.nome}${wi>=0?'. Desejo realizado! +'+est(BONUS):''}`,undo:()=>{if(wi>=0)edit('jogo',j=>{const w=j.desejos[dh]?.[wi];if(w){w.ok=0;delete w.it}});eP(id,q=>Object.assign(q,{m:a.m,g:a.g,z:a.z,k:a.k}));edit(m,d=>{d.inter=d.inter.filter(y=>y.id!=x.id)});if($('#dpv').open)drawPv()}});
+  const e0=estDes(dHoje()),dh=hoje(),wi=v>0?dHoje().findIndex(w=>w.k=='p:'+id&&!w.ok):-1;if(wi>=0)edit('jogo',j=>{Object.assign(j.desejos[dh][wi],{ok:1,it:x.id})}); // interagir realiza o desejo do dia
+  toast({text:`${v>0?'+1':'−1'} aperto de mão com ${p.nome}${wi>=0?'. Desejo realizado!'+(estDes(dHoje())>e0?' +'+est(BONUS):''):''}`,undo:()=>{if(wi>=0)edit('jogo',j=>{const w=j.desejos[dh]?.[wi];if(w){w.ok=0;delete w.it}});eP(id,q=>Object.assign(q,{m:a.m,g:a.g,z:a.z,k:a.k}));edit(m,d=>{d.inter=d.inter.filter(y=>y.id!=x.id)});if($('#dpv').open)drawPv()}});
 }
 let ftp='Todos';
 function drawRel(){
@@ -2030,7 +2131,7 @@ function drawRel(){
   $('#reL').innerHTML=l.filter(p=>ftp=='Todos'||p.tp?.includes(ftp)).map(p=>({p,r:rel(p)})).sort((a,b)=>b.r.g-a.r.g).map(({p,r})=>`<div class="box pc"><button class="ph" data-p="${esc(p.id)}"><span class="av">${fotoP(p)}</span><span><b>${esc(p.nome)}</b><small>${esc(tiposP(p))}</small><small>${contato(p.id)}</small></span></button>${barra('Duradouro',r.g)}${barra('Momento',r.m)}<div class="sb2"><button class="sb" data-i="${esc(p.id)}" data-v="-1" aria-label="Interação ruim com ${esc(p.nome)}">−1 ${HS}</button><button class="sb" data-i="${esc(p.id)}" data-v="1" aria-label="Interação boa com ${esc(p.nome)}">+1 ${HS}</button></div></div>`).join('')||'<div class="box"><p>Ninguém por aqui ainda. Toque em Nova para começar.</p></div>';
 }
 $('#reF').onclick=e=>{const b=e.target.closest('button');if(b){ftp=b.dataset.v;draw()}};
-$('#reL').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i)return interage(b.dataset.i,+b.dataset.v);openPv(b.dataset.p)};
+$('#reL').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i)return interage(b.dataset.i,+b.dataset.v);if(e.target.closest('.av')&&verP(b.dataset.p))return;openPv(b.dataset.p)};
 /* ver pessoa */
 let pvId=null;
 function openPv(id){pvId=id;$('#pvn').value='';drawPv();show('dpv',id)}
@@ -2046,29 +2147,32 @@ function drawPv(){
 }
 $('#pvM').onclick=$('#pvP').onclick=e=>{interage(pvId,e.currentTarget.id=='pvP'?1:-1,$('#pvn').value.trim().slice(0,120));$('#pvn').value='';drawPv()};
 $('#pvA').onclick=e=>{const b=e.target.closest('button');if(b){interage(pvId,1,b.dataset.n);drawPv()}};
+$('#pvF').onclick=()=>{if(!verP(pvId)){$('#dpv').close();openPe(pvId)}};
 $('#pvE').onclick=()=>{const id=pvId;$('#dpv').close();openPe(id)};
 /* editar pessoa */
-let nf; // undefined = não mexeu, null = remover, texto = foto nova
+let nf; // undefined = não mexeu, null = remover, {src, eq} = foto nova ou enquadramento novo
 const lvl=(i,v)=>{$('#'+i).value=v;$('#'+i).style.setProperty('--v',v+'%');$('#'+i+'o').textContent=v};
 function openPe(id){
   const p=PS().find(x=>x.id==id),r=p?rel(p):{g:50,m:50};nf=undefined;$('#peq').textContent=p?'Editar':'Nova pessoa ou pet';$('#peerr').textContent='';
   $('#pen').value=p?.nome||'';$('#pet').value=p?.tel||'';$('#pee').value=p?.email||'';$('#pei').value=p?.insta||'';$('#per').value=p?.redes||'';$('#peo').value=p?.nota||'';$('#pex').value=p?.outro||'';
-  chip($('#petp'),TIPOS.map(t=>[t,t]),p?.tp||['Amigos']);$('#pexB').hidden=!p?.tp?.includes('Outro');lvl('peg',Math.round(r.g));lvl('pem',Math.round(r.m));$('#pedel').hidden=!p;pf(p);petF();show('dpe',id);
+  chip($('#petp'),TIPOS.map(t=>[t,t]),p?.tp||['Amigos']);$('#pexB').hidden=!p?.tp?.includes('Outro');lvl('peg',Math.round(r.g));lvl('pem',Math.round(r.m));$('#pedel').hidden=!p;arg=id;pf();petF();show('dpe',id);
 }
-const pf=p=>{const s=nf===undefined?(p?doc('fp-'+p.id).src:null):nf;$('#peF').innerHTML=s?`<img src="${esc(s)}" alt="">`:sel($('#petp')).includes('Pet')?pata:cristalB;$('#peX').hidden=!s};
+const atF=()=>nf===undefined?(arg?doc('fp-'+arg):null):nf;
+const pf=()=>{const s=atF();$('#peF').innerHTML=imgF(s)||(sel($('#petp')).includes('Pet')?pata:cristalB);$('#peX').hidden=$('#peZ').hidden=!s?.src};
+$('#peZ').onclick=()=>{const f=atF();if(f?.src)enquadra(f,v=>{nf={src:f.src,eq:v};pf()})};
 const petF=()=>{$('#peCt').hidden=sel($('#petp')).join()=='Pet'};
-press($('#petp'),1,()=>{$('#pexB').hidden=!sel($('#petp')).includes('Outro');petF();pf(PS().find(x=>x.id==arg))});
+press($('#petp'),1,()=>{$('#pexB').hidden=!sel($('#petp')).includes('Outro');petF();pf()});
 $('#peg').oninput=$('#pem').oninput=e=>lvl(e.target.id,e.target.value);
-$('#peI').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{nf=await quadrada(f,200);pf()}catch{$('#peerr').textContent='Não consegui abrir essa imagem. Tente JPG ou PNG.'}};
+$('#peI').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{nf={src:await reduz(f,480)};pf();enquadra(nf,v=>{nf.eq=v;pf()})}catch{$('#peerr').textContent='Não consegui abrir essa imagem. Tente JPG ou PNG.'}};
 $('#peX').onclick=()=>{nf=null;pf()};$('#reA').onclick=()=>openPe(null);
 $('#peform').onsubmit=e=>{
   e.preventDefault();const g=i=>$('#'+i).value.trim(),nome=g('pen').slice(0,60),tp=sel($('#petp')),id=arg||uid(),t=Date.now(),old=PS().find(x=>x.id==arg);
   if(!nome||!tp.length)return $('#peerr').textContent=nome?'Escolha pelo menos um tipo.':'Diga o nome.';
   const n={nome,tp,outro:g('pex').slice(0,30),tel:g('pet').slice(0,40),email:g('pee').slice(0,120),insta:g('pei').slice(0,80),redes:g('per').slice(0,600),nota:g('peo').slice(0,600)},ng=+$('#peg').value,nm=+$('#pem').value;
   edit('pessoas',d=>{let p=d.itens.find(x=>x.id==id);if(!p){p={id,g:ng,m:nm,z:0,k:t};d.itens.push(p)}const r=rel(p,t);Object.assign(p,n,{g:Math.round(r.g)==ng?r.g:ng,m:Math.round(r.m)==nm?r.m:nm,z:Math.round(r.m)==nm?r.z:0,k:t})});
-  if(nf!==undefined)edit('fp-'+id,d=>{if(nf)d.src=nf;else delete d.src});$('#dpe').close();if(old)openPv(id);
+  if(nf!==undefined)edit('fp-'+id,d=>{delete d.eq;if(nf){d.src=nf.src;if(nf.eq)d.eq=nf.eq}else delete d.src});$('#dpe').close();if(old)openPv(id);
 };
-$('#pedel').onclick=()=>{const id=arg,p=PS().find(x=>x.id==id),s=doc('fp-'+id).src;$('#dpe').close();edit('pessoas',d=>{d.itens=d.itens.filter(x=>x.id!=id)});edit('fp-'+id,d=>{delete d.src});toast({text:p.nome+' saiu da lista',undo:()=>{edit('pessoas',d=>{d.itens.push(p)});if(s)edit('fp-'+id,d=>{d.src=s})}})};
+$('#pedel').onclick=()=>{const id=arg,p=PS().find(x=>x.id==id),{src:s,eq:q}=doc('fp-'+id);$('#dpe').close();edit('pessoas',d=>{d.itens=d.itens.filter(x=>x.id!=id)});edit('fp-'+id,d=>{delete d.src;delete d.eq});toast({text:p.nome+' saiu da lista',undo:()=>{edit('pessoas',d=>{d.itens.push(p)});if(s)edit('fp-'+id,d=>{d.src=s;if(q)d.eq=q})}})};
 $('#pvM').innerHTML='−1 '+HS;$('#pvP').innerHTML='+1 '+HS;$('#pvM').setAttribute('aria-label','Interação ruim');$('#pvP').setAttribute('aria-label','Interação boa');
 $('#moR').onclick=()=>{$('#mood').close();tab('gente')};
 
@@ -2104,12 +2208,18 @@ $('#inform').onsubmit=e=>{e.preventDefault();const nome=$('#inn').value.trim().s
   if(sub)eI(p,x=>{let q=x.subs.find(y=>y.id==s);if(!q){q={id:uid(),v:0,t};x.subs.push(q)}mv(q)});else if(p)eI(p,mv);else edit('interesses',d=>{d.itens.push({id:uid(),nome,v,t,subs:[]})});$('#din_').close()};
 $('#indel').onclick=()=>{const{p,s,sub}=arg,a=JSON.parse(JSON.stringify(I_()));$('#din_').close();if(sub)eI(p,x=>{x.subs=x.subs.filter(q=>q.id!=s)});else edit('interesses',d=>{d.itens=d.itens.filter(x=>x.id!=p)});toast({text:'Apagado',undo:()=>edit('interesses',d=>{d.itens=a})})};
 // Desejo vindo de um interesse: quanto mais quadradinhos, mais chance; o que está parado há mais tempo ganha um empurrão
+// realizar o desejo marca o interesse como feito hoje (+1 quadradinho); desmarcar devolve
+function marcaI(id,i,ok){
+  const d=hoje(),x=temas().find(y=>y.id==id),w=dHoje()[i];if(!x)return;
+  if(ok){if(x.u==d)return;const b=[+x.v||0,x.t||0,x.u||''],t=Date.now(),v=clamp(nivI(x,t)+1,0,10);eI(id,y=>{y.v=v;y.t=t;y.u=d});edit('jogo',j=>{j.desejos[d][i].bk=b})}
+  else if(w?.bk){const[v,t,u]=w.bk;eI(id,y=>{y.v=v;if(t)y.t=t;else delete y.t;if(u)y.u=u;else delete y.u});edit('jogo',j=>{delete j.desejos[d][i].bk})}
+}
 function desejoI(fora){
   const l=temas().filter(x=>nivI(x)>0&&!fora.includes('i:'+x.id));if(!l.length)return null;
   const x=l.map(x=>({x,p:(nivI(x)/10+Math.min(1,(x.u?dif(x.u,hoje()):7)/14)*.5)*Math.random()})).sort((a,b)=>b.p-a.p)[0].x,sb=x.subs.filter(s=>nivI(s)>0),i=/^t\d+$/.test(x.id)?+x.id.slice(1):-1;
-  const t=sb.length&&Math.random()<.65?'Tirar um tempo para '+sorte(sb).nome:i>=0?sorte(TEMAS[i][1]):'Fazer algo de '+x.nome;return{k:'i:'+x.id,t,ok:0};
+  const su=sb.length&&Math.random()<.65;return{k:'i:'+x.id,t:'Fazer: '+(su?sorte(sb).nome:x.nome),ok:0,...(!su&&i>=0&&TEMAS[i]?{s:sorte(TEMAS[i][1])}:{})};
 }
-const origem=k=>k.startsWith('p:')?(p=>p?(p.tp?.includes('Família')?'Família':'Amizade')+' · '+contato(p.id).toLowerCase():'Relacionamento')(PS().find(x=>'p:'+x.id==k)):k.startsWith('i:')?'Interesse: '+(temas().find(x=>'i:'+x.id==k)?.nome||''):by[k]?.nome||'';
+const origem=k=>k.startsWith('p:')?(p=>p?(p.tp?.includes('Família')?'Família':p.tp?.includes('Amigos')?'Amizade':tiposP(p)||'Relacionamento')+' · '+contato(p.id).toLowerCase():'Relacionamento')(PS().find(x=>'p:'+x.id==k)):k.startsWith('h:')?'Hobby':k.startsWith('i:')?'Interesse: '+(temas().find(x=>'i:'+x.id==k)?.nome||''):by[k]?.nome||'';
 
 /* ========== Trabalho ========== */
 const W=()=>doc('trab');
@@ -2127,13 +2237,13 @@ function drawTrab(){
   const l=W().itens,sal=l.reduce((a,j)=>a+(+j.sal||0),0);
   $('#wkC').innerHTML=cena();$('#wkB').textContent=l.length?(l.length==1?l[0].cargo:l.length+' trabalhos'):gx('Desempregada');$('#wkS').textContent=l.length?(sal?mny(sal)+' por mês'+(l.length>1?' somando tudo':''):''):W().livre==null?'':W().livre?'E feliz com isso.':'E isso está pesando.';
   $('#wkQ').hidden=!!l.length;$$('#wkQ button').forEach(b=>b.setAttribute('aria-pressed',String(W().livre)==b.dataset.v));
-  $('#wkL').innerHTML=l.map(j=>{const p=progW(j),i=esc(j.id);return`<div class="box wk" data-j="${i}"><div class="bh"><div><h2>${esc(j.cargo)}</h2><p class="hint">${esc([j.emp,tempoW(j)].filter(Boolean).join(' · '))}</p></div><button class="sb" data-a="edit">Editar</button></div>
-  ${p==null?'<p class="hint">O progresso aparece quando você criar objetivos ou skills deste trabalho.</p>':`<div class="pt"><span>Progresso<b>${Math.round(p*100)}%</b></span><span class="bar"><i style="width:${p*100}%;--c:${p>.5?'#35c24f':p>.25?'#ffc21f':'#f0433a'}"></i></span></div>`}
-  <label class="stl">Satisfação: <output>${FELW(+j.sat)}, ${+j.sat}%</output><input type="range" class="rg az" min="0" max="100" step="5" value="${+j.sat}" style="--v:${+j.sat}%" data-sat aria-label="Satisfação com ${esc(j.cargo)}"></label>
+  $('#wkL').innerHTML=l.map(j=>{const p=progW(j),i=esc(j.id);return`<div class="box wk" data-j="${i}"><div class="bh"><button class="wkt" data-a="fx" aria-expanded="${!j.fx}"><h2>${esc(j.cargo)}</h2><span class="hint">${esc([j.emp,tempoW(j),j.fx?'satisfação '+FELW(+j.sat).toLowerCase():''].filter(Boolean).join(' · '))}</span></button><button class="sb" data-a="fx" aria-label="${j.fx?'Mostrar':'Resumir'} ${esc(j.cargo)}">${j.fx?'Ver mais':'Ver menos'}</button></div>
+  ${p==null?j.fx?'':'<p class="hint">O progresso aparece quando você criar objetivos ou skills deste trabalho.</p>':`<div class="pt"><span>Progresso<b>${Math.round(p*100)}%</b></span><span class="bar"><i style="width:${p*100}%;--c:${p>.5?'#35c24f':p>.25?'#ffc21f':'#f0433a'}"></i></span></div>`}
+  ${j.fx?'</div>':`<label class="stl">Satisfação: <output>${FELW(+j.sat)}, ${+j.sat}%</output><input type="range" class="rg az" min="0" max="100" step="5" value="${+j.sat}" style="--v:${+j.sat}%" data-sat aria-label="Satisfação com ${esc(j.cargo)}"></label>
   ${+j.sal?`<div class="ir"><div class="ed"><b>${mny(+j.sal)}</b><span>${salPago(j)?'Recebido este mês':'por mês'}</span></div><button class="sb" data-a="sal">Recebi</button></div>`:''}
   <h3>Objetivos</h3><ul class="list">${j.obj.map(o=>`<li><button class="ck" data-o="${esc(o.id)}" aria-pressed="${!!o.ok}" aria-label="Cumprir ${esc(o.nome)}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l5 5 9-11"/></svg></button><div class="ed"><b>${esc(o.nome)}</b>${o.ok?`<span>Cumprido em ${dm(esc(o.ok))}</span>`:''}</div><button class="x" data-xo="${esc(o.id)}" aria-label="Apagar ${esc(o.nome)}">${X}</button></li>`).join('')}</ul><form class="add" data-n="obj"><input id="wo-${i}" maxlength="100" autocomplete="off" placeholder="Entregar um projeto" aria-label="Novo objetivo"><button class="sb">Adicionar</button></form>
   <h3>Skills deste trabalho</h3>${j.sk.map(s=>`<div class="ws"><div class="bh"><b>${esc(s.nome)}</b><button class="x" data-xs="${esc(s.id)}" aria-label="Apagar ${esc(s.nome)}">${X}</button></div><div class="qr"><button class="pm" data-s="${esc(s.id)}" data-v="-1" aria-label="Diminuir ${esc(s.nome)}" ${s.n>0?'':'disabled'}>−</button>${quad(+s.n)}<button class="pm" data-s="${esc(s.id)}" data-v="1" aria-label="Aumentar ${esc(s.nome)}" ${s.n<10?'':'disabled'}>+</button></div></div>`).join('')}<form class="add" data-n="sk"><input id="ws-${i}" maxlength="60" autocomplete="off" placeholder="Organização" aria-label="Nova skill de trabalho"><button class="sb">Adicionar</button></form>
-  ${j.sk.length?`<h3>Evolução das skills</h3><div class="evw"></div>`:''}</div>`}).join('');
+  ${j.sk.length?`<h3>Evolução das skills</h3><div class="evw"></div>`:''}<button class="wide" data-a="edit">Editar trabalho</button></div>`}`}).join('');
   l.forEach((j,n)=>{const el=$$('#wkL .wk')[n].querySelector('.evw');if(el)bars(el,Array.from({length:6},(_,i)=>{const d=mesD(i-5),f=day(new Date(d.getFullYear(),d.getMonth()+1,0,12));return{t:d.toLocaleDateString('pt-BR',{month:'short'}).replace('.',''),v:j.hist.filter(h=>h.d<=f).at(-1)?.v||0,c:'#8d6bff'}}),{fmt:v=>dec(v,v%1?1:0)})});
 }
 const salPago=j=>all('din').some(x=>x.w==j.id&&mesK(x.d)==mesK(hoje()));
@@ -2144,7 +2254,7 @@ $('#wkL').addEventListener('input',e=>{if(e.target.dataset.sat==null)return;cons
 $('#wkL').addEventListener('change',e=>{if(e.target.dataset.sat!=null){const v=+e.target.value;eW(wkid(e),j=>{j.sat=v})}});
 $('#wkL').addEventListener('submit',e=>{e.preventDefault();const i=e.target.querySelector('input'),t=i.value.trim(),k=e.target.dataset.n;if(!t)return;i.value='';eW(wkid(e),j=>{j[k].push(k=='sk'?{id:uid(),nome:t,n:1}:{id:uid(),nome:t})})});
 $('#wkL').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.closest('form'))return;const id=wkid(e),s=b.dataset,j=W().itens.find(x=>x.id==id),a=JSON.parse(JSON.stringify(j)),vol=()=>edit('trab',d=>{d.itens=d.itens.map(x=>x.id==id?a:x)});
-  if(s.a=='edit')openW(id);if(s.a=='sal')openSal(j);
+  if(s.a=='fx')return eW(id,j=>{if(j.fx)delete j.fx;else j.fx=1});if(s.a=='edit')openW(id);if(s.a=='sal')openSal(j);
   if(s.o)eW(id,j=>{const o=j.obj.find(x=>x.id==s.o);if(o.ok)delete o.ok;else o.ok=hoje()});
   if(s.xo){eW(id,j=>{j.obj=j.obj.filter(x=>x.id!=s.xo)});toast({text:'Objetivo apagado',undo:vol})}
   if(s.xs){eW(id,j=>{j.sk=j.sk.filter(x=>x.id!=s.xs)});toast({text:'Skill apagada',undo:vol})}
@@ -2168,7 +2278,8 @@ const estI=()=>{const o=+sel($('#iint'))[0],min=+$('#imin').value||0;$('#iest').
 press($('#iint'),0,estI);$('#imin').oninput=estI;
 /* 🎉 check-in de diversão rende de 0 a 4 (vale o melhor do dia); interesse feito ou desejo de lazer realizado, 2 */
 const confs=()=>all('conf');
-const confN=ds=>confs().filter(c=>ds.includes(c.d)).reduce((a,c)=>a+ +c.n,0)+ds.reduce((a,d)=>a+Math.round(Math.max(0,...S().mood.diversao.filter(c=>day(c.t)==d).map(c=>c.v/25))),0);
+const confN=ds=>confs().filter(c=>ds.includes(c.d)).reduce((a,c)=>a+ +c.n,0)+ds.reduce((a,d)=>a+divD(d),0);
+const divD=d=>Math.max(D[mon(d)]?.dv?.[d]||0,Math.round(Math.max(0,...S().mood.diversao.filter(c=>day(c.t)==d).map(c=>c.v/25)))); // melhor check-in de Diversão do dia
 const cfT_=n=>n+(n==1?' confete':' confetes');
 // O check-in já conta o que veio antes dele; só o que foi feito depois soma. Perde força em 4 dias.
 const efDiv=de=>{const x=confs().filter(c=>c.t>de).reduce((a,c)=>a+c.n*Math.max(0,1-(Date.now()-c.t)/(4*DAY)),0);return .6*(1-Math.exp(-x/4))};
@@ -2202,7 +2313,7 @@ function drawIdx(){
 const premioF=n=>1+(n%7?0:5)+(n%30?0:25)+(n%100?0:100)+(n%365?0:300);
 const totalF=n=>{let a=0;for(let i=1;i<=n;i++)a+=premioF(i);return a};
 const estF=()=>FG().g??totalF(+FG().rec||0);
-const fontes=()=>[['Tarefas, metas e sonhos',ganhos().reduce((a,g)=>a+g.p,0)],['Desejos do dia',Object.values(J().desejos).flat().filter(d=>d.ok).length*BONUS],['Foguinho 🔥',+estF()],['Índice de atividade',estMov()],['Salário de estrelas',estSal()],['Cofrinho',estCof()],['Livros terminados',estLv()],...(usaFe()?[['Semanas de oração',seqO().est.length]]:[]),...(penCC()?[['Compras no crédito',-penCC()],['Faturas pagas em dia',premCC()]]:[]),...(estQ()?[['Parcelamentos quitados',estQ()]]:[])];
+const fontes=()=>[['Tarefas, metas e sonhos',ganhos().reduce((a,g)=>a+g.p,0)],['Desejos do dia',Object.values(J().desejos).reduce((a,l)=>a+estDes(l),0)],['Foguinho 🔥',+estF()],['Índice de atividade',estMov()],['Salário de estrelas',estSal()],['Cofrinho',estCof()],['Livros terminados',estLv()],...(usaFe()?[['Semanas de oração',seqO().est.length]]:[]),...(penCC()?[['Compras no crédito',-penCC()],['Faturas pagas em dia',premCC()]]:[]),...(estQ()?[['Parcelamentos quitados',estQ()]]:[])];
 const faltaF=n=>{let k=n+1;while(k%7&&k%30&&k%100&&k%365)k++;return{d:k-n,e:premioF(k)}};
 
 /* ---------- minha biblioteca ---------- */
@@ -2275,7 +2386,7 @@ const paoC=x=>eBeb(x)||x.k?.includes('pulei')?0:Math.max(1,Math.round(tpr(x.r)[1
 const paes=ds=>ds.reduce((a,d)=>a+(+D[mon(d)]?.pq?.[d]||0),0)+all('comida').filter(x=>ds.includes(x.d)).reduce((a,x)=>a+paoC(x),0)+all('rot').filter(x=>ds.includes(x.d)).reduce((a,x)=>a+(+x.pz||0),0);
 const notaC=x=>notaR(x)*tpr(x.r)[0];
 const notaT=x=>(x.k||[]).reduce((a,k)=>a+(COM[k]?.[1]||0),0)-(x.q!=null&&x.q!=1?.5:0);
-const notaR=x=>eBeb(x)?(qBeb(x)<.35?-1:0):x.np?(s=>s>=.65?2:s>=.45?0:-1)(eqP(x.np,x.r,x.k))-(x.k?.includes('pulei')?.5:0):notaT(x);
+const notaR=x=>eBeb(x)?(qBeb(x)<.35?-1:0):x.np&&x.r=='Sobremesa'?(eqP(x.np,x.r,x.k)>=.65?1:-.5):x.np?(s=>s>=.65?2:s>=.45?0:-1)(eqP(x.np,x.r,x.k))-(x.k?.includes('pulei')?.5:0):notaT(x);
 const diaC=(d,l=comidas())=>{const x=l.filter(c=>c.d==d);return x.some(c=>!eBeb(c))?Math.sign(x.reduce((a,c)=>a+notaC(c),0)):null}; // 1 saudável, 0 equilibrado, -1 fora do comum
 const DC={'1':['🥗','Saudável'],'0':['🍽️','Equilibrado'],'-1':['🍕','Menos saudável']};
 chip($('#cmR'),REF.map(x=>[x,x]),[]);press($('#cmR'),0,()=>{drawAli();drawNp()});
@@ -2293,7 +2404,7 @@ function drawComida(){
   $('#cmT').innerHTML=t.map(([q,v])=>`<div class="pt"><span>${esc(q)}<b>${v}x</b></span><span class="bar"><i style="width:${v/t[0][1]*100}%;--c:var(--btn)"></i></span></div>`).join('')||'<p class="hint">Aparece quando você anotar.</p>';
   const pc=new Set(l.filter(x=>ds.includes(x.d)&&(x.q==0||x.k?.includes('pulei'))).map(x=>x.d)).size;
   $('#cmC').hidden=pc<4;$('#cmC').textContent=`Em ${pc} dos últimos 7 dias você comeu pouco ou pulou refeição. Se estiver difícil comer, vale conversar com um médico ou nutricionista.`;
-  $('#cmL').innerHTML=l.filter(x=>!eBeb(x)).slice(0,30).map(x=>{const a=[x.b||'',(x.it||[]).join(', '),...(x.k||[]).map(k=>COM[k]?.[0]),x.q==0||x.q==2?QTO[x.q]:'',x.sc?gx(SAC[x.sc]):''].filter(Boolean).join(', ')||(x.np?'Refeição':'Quantidade normal');return`<li><div><b>${esc(a)}</b><span>${x.np?Math.round(eqP(x.np,x.r,x.k)*100)+'% equilibrada · ':''}${x.d==hoje()?'Hoje':wd(x.d)+' '+dm(esc(x.d))}${x.r?' · '+esc(x.r.toLowerCase()):''}${x.gt?' · prato de '+(+x.gt)+' g':''}${x.ml?' · bebeu '+lt(+x.ml):''}${efA(x)?' · '+(efA(x)<0?'−':'+')+lt(Math.abs(efA(x)))+' 💧':''}${x.n?' · '+esc(x.n):''}</span></div><strong class="vl">${paoC(x)} 🥖</strong>${del('comida',x.id,'refeição')}</li>`}).join('')||'<li class="none">Suas refeições aparecem aqui.</li>';
+  $('#cmL').innerHTML=l.filter(x=>!eBeb(x)).slice(0,30).map(x=>{const a=[x.b||'',(x.it||[]).join(', '),...(x.k||[]).map(k=>COM[k]?.[0]),x.q==0||x.q==2?QTO[x.q]:'',x.sc?gx(SAC[x.sc]):''].filter(Boolean).join(', ')||(x.np?'Refeição':'Quantidade normal');return`<li><div><b>${esc(a)}</b><span>${x.np&&txEq(x)?txEq(x)+' · ':''}${quandoT(x)}${x.r?' · '+esc(x.r.toLowerCase()):''}${x.gt?' · prato de '+(+x.gt)+' g':''}${x.ml?' · bebeu '+lt(+x.ml):''}${efA(x)?' · '+(efA(x)<0?'−':'+')+lt(Math.abs(efA(x)))+' 💧':''}${x.n?' · '+esc(x.n):''}</span></div><strong class="vl">${paoC(x)} 🥖</strong>${del('comida',x.id,'refeição')}</li>`}).join('')||'<li class="none">Suas refeições aparecem aqui.</li>';
   const g=goalW(),w=ds.map(d=>drank(d)),w0=w.filter(Boolean),m30=mediaA(soma(hoje(),1),30);
   $('#agB').textContent=`${lt(drank())} de ${lt(g)}`;$('#agM').disabled=!drank();$('#agP').textContent='+ '+lt(P().copo||250);$('#agM').textContent='− '+lt(P().copo||250);
   bars($('#wChart'),ds.map((d,i)=>({t:wd(d),v:w[i]/1000,c:w[i]>=g?'#1f8fff':'#7cc4f5'})),{fmt:v=>dec(v),goal:g/1000,goalTxt:`Litros por dia. Linha: ${lt(g)}${kgNow()?', que é 35 ml por kg do seu peso atual':', até você registrar seu peso em Corpo'}.`});
@@ -2322,45 +2433,62 @@ const efB=()=>{const v=clamp(Math.floor(+$('#bbM').value||0),0,5000);return bb?M
 function drawBb(){
   $('#bbC').innerHTML=[...Object.keys(BBL),...meusA().filter(x=>x.l).map(x=>x.id)].map(k=>`<button type="button" data-k="${esc(k)}" aria-pressed="${k==bb}">${esc(bebD(k)[0])}</button>`).join('');
   $('#bbQ').hidden=!bb;mostraA($('#bbE'),efB());if(bb&&!bebD(bb)[1]){$('#bbE').hidden=false;$('#bbE').textContent='Não soma nem tira água.'}
-  const l=comidas().filter(eBeb);$('#bbL').innerHTML=l.slice(0,8).map(x=>`<li><div><b>${esc(x.b||'Bebida')}</b><span>${x.d==hoje()?'Hoje, '+clock(+x.t):wd(x.d)+' '+dm(esc(x.d))}${x.ml?' · '+lt(+x.ml):''}</span></div><strong class="vl ${efA(x)<0?'out':''}">${efA(x)?(efA(x)<0?'−':'+')+lt(Math.abs(efA(x)))+' 💧':'0 💧'}</strong>${del('comida',x.id,x.b||'bebida')}</li>`).join('');
+  const l=comidas().filter(eBeb);$('#bbL').innerHTML=l.slice(0,8).map(x=>`<li><div><b>${esc(x.b||'Bebida')}</b><span>${x.d==hoje()?'Hoje, '+clock(+x.t):quandoT(x)}${x.ml?' · '+lt(+x.ml):''}</span></div><strong class="vl ${efA(x)<0?'out':''}">${efA(x)?(efA(x)<0?'−':'+')+lt(Math.abs(efA(x)))+' 💧':'0 💧'}</strong>${del('comida',x.id,x.b||'bebida')}</li>`).join('');
 }
 $('#bbC').onclick=e=>{const b=e.target.closest('button');if(!b)return;bb=b.dataset.k==bb?'':b.dataset.k;if(bb)$('#bbM').value=bebD(bb)[2];drawBb()};
 $('#bbP').onclick=e=>{const b=e.target.closest('button');if(b){$('#bbM').value=b.dataset.m;drawBb()}};
 $('#bbM').oninput=()=>drawBb();$('#bbO').onclick=()=>openAl(1);
 $('#bbF').onsubmit=e=>{
-  e.preventDefault();const ml=clamp(Math.floor(+$('#bbM').value||0),0,5000);if(!bb||!ml)return $('#bbR').textContent=bb?'Diga quantos ml.':'Escolha a bebida.';
-  $('#bbR').textContent='';const n=bebD(bb),x={id:uid(),t:Date.now(),d:hoje(),r:SB,k:[],q:1,n:'',b:n[0],bq:n[3],ml,hd:efB()},c=poeCom(x,false);bb='';$('#bbM').blur();drawBb();
-  toast({text:`${n[0]}: `+(x.hd<0?x.ag<0?`roubou ${lt(-x.ag)} da sua água`:'queria roubar água, mas você nem tinha':x.ag?`+${lt(x.ag)} de 💧`:'anotado, sem mexer na água'),undo:c.un});
+  e.preventDefault();const ml=clamp(Math.floor(+$('#bbM').value||0),0,5000);if(!bb||!ml)return $('#bbR').textContent=bb?'Diga quantos ml.':'Escolha a bebida.';const w=quandoF('bb');if(w.e)return $('#bbR').textContent=w.e;
+  $('#bbR').textContent='';const n=bebD(bb),x={id:uid(),t:w.t,d:w.d,...(w.hr?{hr:1}:{}),r:SB,k:[],q:1,n:'',b:n[0],bq:n[3],ml,hd:efB()},c=poeCom(x,false);bb='';mostraQ('bb',false);$('#bbM').blur();drawBb();
+  toast({text:`${n[0]}: `+(x.hd<0?x.ag<0?`roubou ${lt(-x.ag)} da água${w.d==hoje()?'':' daquele dia'}`:'queria roubar água, mas não havia nenhuma':x.ag?`+${lt(x.ag)} de 💧`:'anotado, sem mexer na água'),undo:c.un});
 };
 const somaA=(d,q)=>edit(mon(d),m=>{m.agua[d]=Math.max(0,(+m.agua[d]||0)+q)});
+/* "Quando foi?": agora, ou outro dia e hora. A hora é opcional */
+const mostraQ=(p,on)=>{$$('#'+p+'Qu button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='o')==on));$('#'+p+'Bx').hidden=!on;if(!on)$('#'+p+'D').value=$('#'+p+'H').value='';else $('#'+p+'D').max=hoje()};
+['cm','bb'].forEach(p=>{$('#'+p+'Qu').onclick=e=>{const b=e.target.closest('button');if(b)mostraQ(p,b.dataset.v=='o')};mostraQ(p,false)});
+function quandoF(p){
+  const t=Date.now(),h=hoje(),dv=$('#'+p+'D').value,hv=$('#'+p+'H').value,d=dv||h;if(d>h)return{e:'Esse dia ainda não chegou.'};
+  if(!hv)return{t:d==h?t:at12(d),d};const T=new Date(d+'T'+hv).getTime();return T>t?{e:'Essa hora ainda não chegou. Se foi ontem, escolha o dia.'}:{t:T,d,hr:1};
+}
+const quandoT=x=>(x.d==hoje()?'Hoje':x.d==ontem()?'Ontem':wd(x.d)+' '+dm(esc(x.d)))+(x.hr?', '+clock(+x.t):'');
 $('#cmform').onsubmit=e=>{
-  e.preventDefault();const t=Date.now(),v=$('#cmD').value,d=v&&v<hoje()?v:hoje(),k=sel($('#cmK')),q=+(sel($('#cmQ'))[0]??1),n=$('#cmN').value.trim().slice(0,120),r=sel($('#cmR'))[0]||'';
+  e.preventDefault();const w=quandoF('cm'),{t,d}=w,k=sel($('#cmK')),q=+(sel($('#cmQ'))[0]??1),n=$('#cmN').value.trim().slice(0,120),r=sel($('#cmR'))[0]||'';
   pesaA().forEach(q=>k.includes(q)||k.push(q));
   if(!k.length&&q==1&&!n&&!r&&!npT)return $('#cmE').textContent='Marque como foi, ou escreva o que você comeu.';
-  $('#cmE').textContent='';const np=npT?lerNp():null,x={id:uid(),t,d,r,k,q,n,...(np?{np}:{}),...(sel($('#cmSa'))[0]&&!k.includes('pulei')?{sc:sel($('#cmSa'))[0]}:{}),...(Object.keys(prat).length?{it:Object.keys(prat).map(i=>nomeA(i)+(qtd[i]?' '+qtd[i]+' '+uniA(i):prat[i]>1?' ×'+prat[i]:''))}:{}),...(mlF(r)?{ml:mlF(r)}:{}),...(hdF(r)||mlF(r)?{hd:hdF(r)}:{}),...(totG()&&Object.keys(prat).filter(i=>!liqA(i)).length>1?{gt:totG()}:{})},sac=np&&!k.includes('pulei')?(np.p>1&&np.f>1?.1:np.a>2&&np.f<2?-.1:0):0,f=$('#cmF').checked&&d==hoje()&&!k.includes('pulei'),c=poeCom(x,f,sac);zeraNp();
-  $('#cmN').value=$('#cmD').value='';$('#cmN').blur();chip($('#cmK'),Object.entries(COM).map(([k,[n]])=>[k,n]),[]);chip($('#cmR'),REF.map(x=>[x,x]),[]);chS();drawHd();chip($('#cmQ'),QTO.map((n,i)=>[''+i,n]),'1');
-  toast({text:'Refeição '+(np?Math.round(eqP(np,r,k)*100)+'% equilibrada':'anotada')+(paoC(x)?'. +'+paoC(x)+' 🥖':'')+(x.hd<0?x.ag<0?'. 🥤 Roubou '+lt(-x.ag)+' da sua água':'. 🥤 Queria roubar água, mas você nem tinha':x.ag>0?'. +'+lt(x.ag)+' de 💧':'')+(f?'. Fome em '+Math.round(raw(by.fome)*100)+'%':'')+(c.j?'. Juntei com '+NJA[c.j.src]:c.rx?'. Marquei na Rotina':''),undo:c.un});
+  if(w.e)return $('#cmE').textContent=w.e;
+  $('#cmE').textContent='';const np=npT?lerNp():null,x={id:uid(),t,d,...(w.hr?{hr:1}:{}),r,k,q,n,...(np?{np}:{}),...(sel($('#cmSa'))[0]&&!k.includes('pulei')?{sc:sel($('#cmSa'))[0]}:{}),...(Object.keys(prat).length?{it:Object.keys(prat).map(i=>nomeA(i)+(qtd[i]?' '+qtd[i]+' '+uniA(i):prat[i]>1?' ×'+prat[i]:''))}:{}),...(mlF(r)?{ml:mlF(r)}:{}),...(hdF(r)||mlF(r)?{hd:hdF(r)}:{}),...(totG()&&Object.keys(prat).filter(i=>!liqA(i)).length>1?{gt:totG()}:{})},sac=np&&!k.includes('pulei')?(np.p>1&&np.f>1?.1:np.a>2&&np.f<2?-.1:0):0,f=$('#cmF').checked&&(d==hoje()||!!w.hr&&Date.now()-t<DAY)&&!k.includes('pulei'),c=poeCom(x,f,sac);zeraNp();
+  $('#cmN').value='';mostraQ('cm',false);$('#cmN').blur();chip($('#cmK'),Object.entries(COM).map(([k,[n]])=>[k,n]),[]);chip($('#cmR'),REF.map(x=>[x,x]),[]);chS();drawHd();chip($('#cmQ'),QTO.map((n,i)=>[''+i,n]),'1');
+  toast({text:(r=='Sobremesa'?'Sobremesa ':'Refeição ')+(w.hr||d!=hoje()?'de '+quandoT(x).toLowerCase()+' ':'')+(np&&txEq(x)?txEq(x):'anotada')+(paoC(x)?'. +'+paoC(x)+' 🥖':'')+(x.hd<0?x.ag<0?'. 🥤 Roubou '+lt(-x.ag)+' da sua água':'. 🥤 Queria roubar água, mas você nem tinha':x.ag>0?'. +'+lt(x.ag)+' de 💧':'')+(f?'. Fome em '+Math.round(raw(by.fome)*100)+'%':'')+(c.j?'. Juntei com '+NJA[c.j.src]:c.rx?'. Marquei na Rotina':''),undo:c.un});
 };
 
 /* ---------- o que tinha no prato ---------- */
 // Níveis de 0 a 4. Faixas inspiradas no prato saudável de Harvard (metade verduras e frutas, 1/4 proteína, 1/4 carboidrato integral) e na OMS (pouco açúcar livre).
 const NU={
- c:{n:'Carboidratos',ex:'arroz, pão, massa, batata',i:[2,3],w:1,av:[1.4,3.2],lo:'Carboidrato dá energia. Prefira arroz integral, aveia, batata-doce ou mandioca.',hi:'Troque uma parte do arroz, pão ou massa por verduras, e prefira os integrais.'},
+ c:{n:'Carboidratos',ex:'arroz, pão, massa, batata',i:[2,3],w:.75,av:[1.4,3.2],lo:'Carboidrato dá energia. Prefira arroz integral, aveia, batata-doce ou mandioca.',hi:'Troque uma parte do arroz, pão ou massa por verduras, e prefira os integrais.'},
  f:{n:'Fibras',ex:'feijão, integrais, casca de fruta',i:[2,4],w:1.25,av:[1.7,4],lo:'Some feijão, lentilha, aveia, chia ou fruta com casca.'},
- p:{n:'Proteínas',ex:'carne, ovo, feijão, tofu',i:[2,3],w:1,av:[1.5,3.3],lo:'Coloque ovo, frango, peixe, feijão, grão-de-bico ou tofu na refeição.',hi:'Tem bastante proteína. Abra espaço no prato para verduras e legumes.'},
+ p:{n:'Proteínas',ex:'carne, ovo, feijão, tofu',i:[2,3.5],w:1.25,av:[1.5,3.5],lo:'Coloque ovo, frango, peixe, feijão, grão-de-bico ou tofu na refeição.',hi:'Tem bastante proteína. Abra espaço no prato para verduras e legumes.'},
  l:{n:'Lacticínios',ex:'leite, queijo, iogurte',i:[0,2],w:.25,av:[0,2.5],hi:'Reduza um pouco, principalmente os queijos mais gordos. Iogurte natural é boa troca.'},
- v:{n:'Vitaminas',ex:'verduras, legumes, frutas',i:[3,4],w:1.5,av:[2.2,4],lo:'Tente encher metade do prato com verduras e legumes de cores diferentes, e uma fruta por dia.'},
+ v:{n:'Vitaminas',ex:'verduras, legumes, frutas',i:[2,4],w:1,av:[1.7,4],lo:'Tente encher metade do prato com verduras e legumes de cores diferentes, e uma fruta por dia.'},
  a:{n:'Açúcares',ex:'doce, refrigerante, suco adoçado',i:[0,1],w:1.5,av:[0,1.4],hi:'Troque refrigerante e suco adoçado por água, e a sobremesa por fruta em alguns dias.'}};
 const NV=['Nada','Pouco','Médio','Bastante','Muito'],NKS=Object.keys(NU);
 const leveR=r=>['Lanche','Lanchinho','Café da manhã','Ceia'].includes(r),soDoce=r=>r=='Sobremesa'||r==SB; // refeições menores pedem menos de cada coisa
-const ideal=(k,r)=>soDoce(r)?[0,k=='a'?1:4]:leveR(r)?({c:[1,3],f:[1,4],p:[1,3],v:[1,4]}[k]||NU[k].i):NU[k].i;
-const pontoN=(k,v,r)=>{const[a,b]=ideal(k,r),d=v<a?a-v:v>b?v-b:0;return d>=2?0:1-d/2};
-// Média ponderada; açúcar acima da medida derruba a nota toda (até a metade), e fritura ou besteira tira 15 pontos
+const ideal=(k,r)=>soDoce(r)?[0,k=='a'?1:4]:leveR(r)?({c:[1,3],f:[1,4],p:[1,3.5],v:[1,4]}[k]||NU[k].i):NU[k].i;
+// 1 dentro da faixa; abaixo dela vale a proporção (nada é zero, não meio ponto); acima, perde 25% por nível
+const pontoN=(k,v,r)=>{const[a,b]=ideal(k,r);return v<a?v/a:v>b?Math.max(0,1-(v-b)/4):1};
 const ruimK=k=>(k||[]).some(x=>x=='frit'||x=='best');
-const eqP=(np,r,k)=>Math.max(.05,NKS.reduce((a,q)=>a+NU[q].w*pontoN(q,+np[q]||0,r),0)/NKS.reduce((a,q)=>a+NU[q].w,0)*(.5+.5*pontoN('a',+np.a||0,r))-(ruimK(k)?.15:0));
+/* Nota da refeição: o que ela TEM (carboidrato, fibra, proteína, vegetais). Açúcar acima de 10 g desconta até 40%, e fritura ou ultraprocessado, 15 pontos.
+   Não ter açúcar não dá ponto, senão um doce pequeno passaria por refeição. Doce tem conta própria: vale fruta, fibra, leite, e o açúcar pesa. */
+function eqP(np,r,k){
+  const n=q=>+np[q]||0,fora=ruimK(k)?.15:0;
+  if(r=='Sobremesa')return clamp(.3+.45*Math.min(1,n('v'))+.15*Math.min(1,n('f'))+.15*Math.min(1,(n('p')+n('l'))/1.5)-.1*n('a')-fora,.05,1);
+  const w=q=>q=='p'&&['Lanchinho','Lanche','Ceia'].includes(r)?.5:NU[q].w,l=['c','f','p','v'];
+  return clamp(l.reduce((a,q)=>a+w(q)*pontoN(q,n(q),r),0)/l.reduce((a,q)=>a+w(q),0)*(1-Math.min(.4,Math.max(0,n('a')-1)*.15))-fora,.05,1);
+}
+const txEq=x=>x.r=='Sobremesa'?'':Math.round(eqP(x.np,x.r,x.k)*100)+'% equilibrada'; // sobremesa não é refeição: não leva porcentagem
 const pesaA=()=>[[1,'frit'],[2,'best']].filter(([n])=>Object.keys(prat).some(i=>ALI[i]?.[7]==n)).map(x=>x[1]);
 const kForm=()=>[...sel($('#cmK')),...pesaA()];
-const nomeP=s=>s>=.8?'Muito equilibrada':s>=.65?'Equilibrada':s>=.45?'Mais ou menos':'Desequilibrada';
+const nomeP=s=>s>=.85?'Muito equilibrada':s>=.65?'Equilibrada':s>=.45?'Mais ou menos':'Desequilibrada';
 let npT=false;
 $('#npL').innerHTML=NKS.map(k=>`<label class="nr"><span><b>${NU[k].n}</b><output id="np-${k}o"></output></span><small>${NU[k].ex}</small><input type="range" class="rg az" id="np-${k}" min="0" max="4" step=".5" value="0"></label>`).join('');
 const lerNp=()=>Object.fromEntries(NKS.map(k=>[k,+$('#np-'+k).value]));
@@ -2369,7 +2497,7 @@ function drawNp(){
   const np=lerNp(),r=sel($('#cmR'))[0]||'';
   for(const k of NKS){const e=$('#np-'+k),s=pontoN(k,np[k],r);e.style.setProperty('--v',np[k]*25+'%');e.style.setProperty('--btn',!npT?'':s==1?'#2fae4a':s>=.5?'#e8a90c':'#e5453c');$('#np-'+k+'o').textContent=npT?NV[Math.round(np[k])]:''}
   drawHd();$('#npX').hidden=!npT;$('#npR').hidden=!npT;if(!npT)return;
-  const kf=kForm(),s=eqP(np,r,kf),d=difs(np,r).slice(0,2);$('#npR').innerHTML=`<b>${nomeP(s)}, ${Math.round(s*100)}% · ${paoC({np,r,k:kf})} 🥖</b>${d.map(x=>`<p>${NU[x.k].n}: ${x.d=='lo'?'faltou':'passou do ponto'}. ${NU[x.k][x.d]}</p>`).join('')||(ruimK(kf)?'':'<p>Tudo na medida.</p>')}${ruimK(kf)?'<p>Fritura ou ultraprocessado tira 15 pontos. Assado, grelhado ou caseiro é boa troca.</p>':''}`;
+  const kf=kForm(),s=eqP(np,r,kf),d=difs(np,r).slice(0,2);$('#npR').innerHTML=r=='Sobremesa'?`<b>${s>=.65?'Sobremesa com fruta':'Doce para aproveitar'} · ${paoC({np,r,k:kf})} 🥖</b><p>${s>=.65?'Boa escolha: doce com fibra e vitaminas.':'Sobremesa não é refeição, então não leva nota de equilíbrio. Saboreie com calma.'}</p>`:`<b>${nomeP(s)}, ${Math.round(s*100)}% · ${paoC({np,r,k:kf})} 🥖</b>${d.map(x=>`<p>${NU[x.k].n}: ${x.d=='lo'?'faltou':'passou do ponto'}. ${NU[x.k][x.d]}</p>`).join('')||(ruimK(kf)?'':'<p>Tudo na medida.</p>')}${ruimK(kf)?'<p>Fritura ou ultraprocessado tira 15 pontos. Assado, grelhado ou caseiro é boa troca.</p>':''}`;
 }
 const zeraNp=()=>{npT=false;prat={};ajN={};qtd={};$('#alW').value='';drawAli();NKS.forEach(k=>{$('#np-'+k).value=0});drawNp()};
 $('#npL').oninput=e=>{const k=e.target.id.slice(3);npT=true;ajN[k]=+e.target.value-autoN()[k];drawNp()};$('#npX').onclick=zeraNp;
@@ -2449,7 +2577,7 @@ $('#alM').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b
 $('#alform').onsubmit=e=>{e.preventDefault();const nome=$('#alNo').value.trim().slice(0,40);if(!nome)return $('#alE').textContent='Diga qual é o alimento.';const x={id:'a'+uid(),nome,r:arg,p:clamp(Math.floor(+$('#alPo').value||0),0,2000)||100,l:sel($('#alT'))[0]=='l'?1:0,np:Object.fromEntries(NKS.map(k=>[k,+$('#al-'+k).value]))};edit('perfil',p=>{p.ali=[...(p.ali||[]),x].slice(-60)});$('#dal').close();if(arg==SB&&x.l){bb=x.id;$('#bbM').value=x.p;return drawBb()}prat[x.id]=1;poePrat()};
 
 function drawPrato(){ // média dos últimos 7 dias, com o que está alto ou baixo
-  const ds=semD(),l=comidas().filter(x=>x.np&&ds.includes(x.d)),n=l.length;
+  const ds=semD(),l=comidas().filter(x=>x.np&&x.r!='Sobremesa'&&ds.includes(x.d)),n=l.length;
   $('#ptS').textContent=!n?'Preencha as barrinhas ao anotar uma refeição para ver aqui o que sobra e o que falta.':`Média de ${n} ${n==1?'refeição':'refeições'}: ${Math.round(avg(l.map(x=>eqP(x.np,x.r,x.k)))*100)}% equilibradas.`+(n<3?' Com 3 ou mais, eu dou dicas.':'');
   if(!n){$('#ptL').innerHTML='';$('#ptD').hidden=true;return}
   const m=NKS.map(k=>{const v=l.reduce((a,x)=>a+(+x.np[k]||0)*tpr(x.r)[0],0)/l.reduce((a,x)=>a+tpr(x.r)[0],0),q=leveQ(l,k),[a,b]=NU[k].av;return{k,v,d:v<a*q?'lo':v>b?'hi':''}});
@@ -2808,13 +2936,14 @@ function montaG(){ // refaz a grade só quando a escolha muda
     el.innerHTML=l.map((n,i)=>`<button class="need${i>=l.length-(l.length%2||2)?' fim':''}" id="n-${n.id}"><span class="top">${n.svg}<b>${n.nome}</b></span><span class="bar" style="display:block"><i></i></span><small></small></button>`).join('')});
 }
 function menuV(){const e=P().escT||[];$$('#dmod [data-t]').forEach(b=>{b.hidden=e.includes(b.dataset.t)})}
+$$('.sbs').forEach(d=>d.onclick=e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)}); // Corpo é parte de Saúde; Semana, de Vida
 const ABAS=$$('#dmod [data-t]').map(b=>[b.dataset.t,b.textContent.trim()]);
 function drawEsc(){
-  $('#esB').innerHTML=N.map(n=>`<button type="button" data-v="${n.id}" aria-pressed="${!oc(n.id)}">${n.nome}</button>`).join('');
+  $('#esB').innerHTML=N.map(n=>`<button type="button" data-v="${n.id}" aria-pressed="${!oc(n.id)}">${n.nome}</button>`).join('')+`<button type="button" data-v="cautela" aria-pressed="${!oc('cautela')}">Cautela</button>`;
   $('#esT').innerHTML=ABAS.map(([t,n])=>`<button type="button" data-v="${t}" aria-pressed="${!(P().escT||[]).includes(t)}">${n}</button>`).join('');
 }
 const viraE=(k,max)=>e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v,l=P()[k]||[];if(!l.includes(v)&&l.length>=max-1)return toast({text:'Deixe pelo menos um ligado.'});edit('perfil',p=>{p[k]=l.includes(v)?l.filter(x=>x!=v):[...l,v]})};
-$('#esB').onclick=viraE('esc',N.length);$('#esT').onclick=viraE('escT',ABAS.length);
+$('#esB').onclick=viraE('esc',N.length+1);$('#esT').onclick=viraE('escT',ABAS.length);
 
 /* ========== modo descanso ========== */
 const DSC=()=>doc('vida').desc||[];
@@ -2832,19 +2961,21 @@ $('#dsX').onclick=()=>{fimDs();toast({text:'Bem-vinda de volta!'.replace('vinda'
 // S().ref lembra a última vez que você comeu: marcar na Rotina e anotar em Alimentação em até 3 horas são a mesma refeição.
 // Já o ajuste na mão não é refeição: ela rende tudo, e a barra só não sobe em dobro se o ajuste foi há menos de 1 hora.
 const jaMao=(b,q)=>{const m=S().mao?.[b];return m&&Date.now()-m.t<H?Math.max(0,q-m.q):q};
-const jaC=(src,t=Date.now())=>{const r=S().ref;return r&&r.src!='tap'&&r.src!=src&&t>=r.t&&t-r.t<3*H?r:null};
+const jaC=(src,t=Date.now())=>{const r=S().ref;return r&&r.src!='tap'&&r.src!=src&&Math.abs(t-r.t)<3*H?r:null};
 const outraR=(tipo,nome)=>!!RXR[tipo]&&Object.values(RXR).some(q=>q.test(nome||''))&&!RXR[tipo].test(nome); // 'Almoçar' na Rotina não é o lanchinho de duas horas depois
 const poeRef=r=>act(s=>{if(r)s.ref=r;else delete s.ref});
 const RXR={'Café da manhã':/caf[eé]/i,'Almoço':/almo/i,'Jantar':/jant/i,'Lanchinho':/lanch/i,'Ceia':/ceia/i,'Brunch':/brunch|almo/i};
+// Refeição de horas atrás: sobe a Fome como se tivesse sido na hora e desconta o que já gastou de lá para cá. Se você ajustou a barra depois de comer, vale o ajuste
+function retF(x,al,j){const n=by.fome,s=S(),t=Date.now();if(s.sl||s.mao?.fome?.t>x.t)return 0;const lT=raw(n,x.t),a=x.sc=='t'?1:x.sc=='p'?(1-lT)/2:j?Math.max(0,al-j.q):al,q=clamp(lT+a,0,1)-(t-x.t)/(dur(n)*MIN)-raw(n);return q>0?somaB('fome',q):0}
 function poeCom(x,sobe,sac=0){ // anota a refeição e devolve como desfazer
   const d=x.d,h=d==hoje(),pr=!soDoce(x.r)&&!x.k.includes('pulei'),j0=h&&pr?jaC('com',x.t):null,j=j0&&!(j0.src=='rot'&&outraR(x.r,j0.n))?j0:null,a0=S().ref,m=mon(d);
   const rr=h&&pr&&RXR[x.r]?rotD(d).find(r=>r.cl=='refeicao'&&!feitoR(r,d)&&RXR[x.r].test(r.nome)):null,rx=rr&&{id:'rt-'+rr.id+'-'+d,t:x.t,d,r:rr.id,n:rr.nome,cl:'refeicao',g:0,b:'',q:0,ag:0,pz:0};
   const pq=j?.src=='tap'&&j.pz?1:0,rp=j?.src=='rot'?j.id:'';
   {const a=drank(d);x.ag=Math.max(0,a+(x.hd??(+x.ml||0)))-a;if(x.ag)somaA(d,x.ag);else if(x.hd==null&&!x.ml)delete x.ag}
     edit(m,q=>{q.comida.push(x);if(rx)q.rot.push(rx);if(pq)q.pq={...q.pq,[d]:Math.max(0,(+q.pq?.[d]||0)-1)};if(rp)q.rot.forEach(y=>{if(y.id==rp)y.pz=0})});
-  const l0=raw(by.fome),al=x.sc=='t'?1:x.sc=='p'?(1-l0)/2:tpr(x.r)[2]*[.5,1,1.5][x.q??1]+sac,g=sobe&&h?somaB('fome',x.sc?al:j?Math.max(0,al-j.q):jaMao('fome',al)):0; // o quanto você ficou satisfeita manda mais que o tamanho do prato
-  if(h&&pr)poeRef({t:x.t,src:'com',q:al,id:x.id,r:x.r});
-  return{j,rx,un:()=>{if(x.ag)somaA(d,-x.ag);edit(m,q=>{q.comida=q.comida.filter(y=>y.id!=x.id);if(rx)q.rot=q.rot.filter(y=>y.id!=rx.id);if(pq)q.pq={...q.pq,[d]:(+q.pq?.[d]||0)+1};if(rp)q.rot.forEach(y=>{if(y.id==rp)y.pz=2})});if(g)somaB('fome',-g);if(h&&pr)poeRef(a0)}};
+  const l0=raw(by.fome),al=x.sc=='t'?1:x.sc=='p'?(1-l0)/2:tpr(x.r)[2]*[.5,1,1.5][x.q??1]+sac,ret=x.hr&&Date.now()-x.t>10*MIN,g=ret?(sobe?retF(x,al,j):0):sobe&&h?somaB('fome',x.sc?al:j?Math.max(0,al-j.q):jaMao('fome',al)):0; // o quanto você ficou satisfeita manda mais que o tamanho do prato
+  const nr=h&&pr&&!(a0&&a0.t>x.t);if(nr)poeRef({t:x.t,src:'com',q:al,id:x.id,r:x.r});
+  return{j,rx,un:()=>{if(x.ag)somaA(d,-x.ag);edit(m,q=>{q.comida=q.comida.filter(y=>y.id!=x.id);if(rx)q.rot=q.rot.filter(y=>y.id!=rx.id);if(pq)q.pq={...q.pq,[d]:(+q.pq?.[d]||0)+1};if(rp)q.rot.forEach(y=>{if(y.id==rp)y.pz=2})});if(g)somaB('fome',-g);if(nr)poeRef(a0)}};
 }
 const NJA={tap:'o toque em Fome',rot:'a Rotina',com:'a Alimentação'};
 
@@ -2955,7 +3086,7 @@ $('#feP').onclick=e=>{const b=e.target.closest('button');if(b)orar(+b.dataset.n)
 $('#t-fe').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(b)apagaFe(b.dataset.k,b.dataset.x)});
 $('#feG').onclick=()=>{
   const d=hoje();if(saldoO()<CUSTO||dHoje().some(w=>w.x))return;const w=desejoI(dHoje().map(x=>x.k))||desejoI([]);if(!w)return toast({text:'Escolha alguns interesses primeiro, na aba Interesses. O desejo extra vem deles.'});
-  const b=dHoje().length?[]:sorteia([w.k],3),g={id:uid(),t:Date.now(),d,v:CUSTO};
+  const b=dHoje().length?[]:sorteia([w.k],NDES),g={id:uid(),t:Date.now(),d,v:CUSTO};
   edit('jogo',j=>{j.desejos[d]=[...(j.desejos[d]||[]),...b,{...w,x:1}]});edit('fe',f=>{f.gastos.push(g)});
   toast({text:'Desejo extra: '+w.t+'. Ele está na Home.',undo:()=>{edit('jogo',j=>{j.desejos[d]=(j.desejos[d]||[]).filter(y=>!y.x)});edit('fe',f=>{f.gastos=f.gastos.filter(y=>y.id!=g.id)})}});
 };
@@ -2977,6 +3108,79 @@ $('#reform').onsubmit=e=>{
 };
 $('#grForm').onsubmit=e=>{e.preventDefault();const tx=$('#grTx').value.trim().slice(0,300);if(!tx)return;const z=poeFe('gra',{tx});$('#grTx').value='';toast({text:'Gratidão anotada',undo:z.un})};
 
+/* ========== moedas e emblemas ========== */
+// [chave, símbolo, moeda, área, quanto rende um dia bom, barra ligada, aba, como ganhar]
+const MOE=[
+ ['raio','⚡','Raios','Treino',5,'mov','mov','Registre atividades físicas: quanto mais intensas e longas, mais raios.'],
+ ['cer','🧠','Cérebros','Intelecto',5,'intelecto','estudo','Estude, leia ou resolva algo. A cada 30 minutos: leve 1, moderada 2, intensa 3.'],
+ ['zzz','💤','Zzz','Sono',7,'energia','sono','Registre seu sono. Cerca de 1 por hora bem dormida.'],
+ ['pao','🥖','Pães','Alimentação',7,'fome','comida','Anote as refeições. As mais equilibradas rendem mais.'],
+ ['agua','💧','Litros de água','Água',2,'agua','comida','Anote o que você bebe. Aqui conta em litros.'],
+ ['gem','💎','Diamantes','Rotina e cuidado',5,null,'rotina','Cumpra a rotina e os cuidados de higiene.'],
+ ['conf','🎉','Confetes','Diversão',3,'diversao','inter','Faça algo dos seus interesses, realize desejos de lazer e conte como foi a diversão.'],
+ ['mao','🤝','Apertos de mão','Relações',1.5,'social','gente','Registre interações boas com as pessoas e os pets.'],
+ ['ora','🙏','Orações','Vida espiritual',2,'espirito','fe','Registre suas orações. Contam até 5 por dia.'],
+ ['smi','🙂','Smileys','Metas e bem-estar',4,'felicidade','metas','Cumpra tarefas e metas, agradeça, cuide de si e anote o que te fez bem.']];
+// [nome, dias bons para chegar lá, cor clara, cor escura, cor do nome]
+const EMN=[['Papel',3,'#ffffff','#e3dccb'],['Cartolina',10,'#ffc9d9','#f28bab'],['Latão',25,'#f1e08a','#b99a35'],['Cobre',50,'#f0a27c','#b4532a'],['Bronze',90,'#d9a066','#80501f'],['Prata',150,'#f4f7fb','#9aa7b8'],['Ouro',240,'#ffe777','#e09a00'],['Pérola',365,'#ffffff','#d9c6ea'],['Diamante',540,'#dcfbff','#5fc4ee'],['Obsidiana',800,'#6d5a92','#120c20']];
+const redon=v=>{const p=10**Math.max(0,Math.floor(Math.log10(v))-1);return Math.max(1,Math.round(v/p)*p)};
+const alvoE=(m,i)=>redon(m[4]*EMN[i][1]);
+function moeD(){return memo('moe',()=>{ // {moeda: {dia: quanto}}
+  const o=Object.fromEntries(MOE.map(m=>[m[0],{}])),add=(k,d,v)=>{if(v)o[k][d]=(o[k][d]||0)+v};
+  movs().forEach(m=>add('raio',m.d,raios(m)));all('estudo').forEach(x=>add('cer',x.d,cer(x)));sonos().forEach(x=>add('zzz',day(x.b),zzz(x)));for(const d in o.zzz)o.zzz[d]=Math.max(0,o.zzz[d]-zR(d));
+  all('comida').forEach(x=>add('pao',x.d,paoC(x)));all('rot').forEach(x=>{add('pao',x.d,+x.pz||0);add('gem',x.d,+x.g||0)});all('hig').forEach(x=>add('gem',x.d,+x.g||0));all('comida').forEach(x=>add('gem',x.d,+x.g||0));
+  confs().forEach(x=>add('conf',x.d,+x.n||0));const dv=new Set(S().mood.diversao.map(c=>day(c.t)));
+  for(const i in D)if(i.startsWith('m-')){for(const d in D[i].agua)add('agua',d,Math.max(0,+D[i].agua[d]||0)/1000);for(const d in D[i].pq||{})add('pao',d,+D[i].pq[d]||0);for(const d in D[i].dv||{})dv.add(d)}
+  dv.forEach(d=>add('conf',d,divD(d)));all('inter').forEach(x=>+x.v>0&&add('mao',day(x.t),+x.v));
+  oras().forEach(x=>add('ora',x.d,+x.n||0));for(const d in o.ora)o.ora[d]=Math.min(5,o.ora[d]);[...ganhos(),...coisas()].forEach(g=>g.p>0&&add('smi',g.d,g.p));return o;
+})}
+const totM=(k,de='')=>{const o=moeD()[k];let a=0;for(const d in o)if(d>=de)a+=o[d];return a};
+const nM=(m,v)=>m[0]=='agua'?dec(v,v<10&&v%1?1:0)+' L':(Math.floor(v*2)/2).toLocaleString('pt-BR')+' '+m[1];
+const nivE_=(m,v=totM(m[0]))=>{let n=-1;while(n<9&&v>=alvoE(m,n+1)-1e-9)n++;return n}; // -1 a 9
+const moeV=()=>MOE.filter(m=>!(m[5]&&oc(m[5]))&&!(m[0]=='ora'&&!usaFe()));
+// medalha: quanto mais nobre, mais pontas
+function medalha(m,n){
+  const q=n<0,p=8+Math.max(0,n)*1.0|0,k=n<1?0:n<3?1.6:n<5?2.6:n<7?3.6:4.8,R=27,pts=Array.from({length:p*2},(_,i)=>{const a=Math.PI*i/p-Math.PI/2,r=i%2?R-k:R+(k?1.5:0);return(40+r*Math.cos(a)).toFixed(1)+' '+(34+r*Math.sin(a)).toFixed(1)}).join('L');
+  const fita=n<2?'':`<path d="M26 52l-7 25 10-5 7 8 4-20zM54 52l7 25-10-5-7 8-4-20z" fill="${['#1f8fff','#1f8fff','#1f8fff','#ff7b5c','#ff7b5c','#1658e8','#e0245e','#8d6bff','#1658e8','#c22b4f'][n]}" stroke="#12275c" stroke-width="2.4" stroke-linejoin="round"/>`;
+  const corpo=n==0?`<path d="M14 10h44l8 8v42H14z" fill="url(#em0)" stroke="#12275c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="5 3"/><path d="M58 10v8h8" fill="none" stroke="#12275c" stroke-width="2.4"/>`:n==1?`<rect x="13" y="8" width="54" height="52" rx="7" fill="url(#em1)" stroke="#12275c" stroke-width="2.6"/>`:`<path d="M${pts}Z" fill="${q?'none':`url(#em${n})`}" stroke="${q?'currentColor':'#12275c'}" stroke-width="2.6" stroke-linejoin="round" ${q?'stroke-dasharray="4 5" opacity=".45"':''}/>`;
+  const brilho=n<5?'':n==8?'<path d="M40 9l9 12H31zM17 34l14-13 9 27zM63 34L49 21l-9 27z" fill="#fff" opacity=".45"/>':n==9?'<path d="M20 24L38 11l-6 17zM52 52l8-14-14 6z" fill="#b79bff" opacity=".55"/>':'<path d="M20 30a21 21 0 0 1 14-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>';
+  return`<svg viewBox="0 0 80 82" class="mdl" role="img" aria-label="${m[2]}: ${q?'sem emblema ainda':EMN[n][0]}">${fita}${corpo}${n>1?`<circle cx="40" cy="34" r="18" fill="${n==9?'#2b2140':'#ffffff'}" opacity="${n==9?.85:.6}"/>`:''}${brilho}<text x="40" y="${n==0||n==1?43:42}" text-anchor="middle" font-size="23" ${q?'opacity=".4"':''}>${m[1]}</text></svg>`;
+}
+$('#emDefs').innerHTML=EMN.map(([,,a,b],i)=>`<linearGradient id="em${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/>${i==7?'<stop offset=".4" stop-color="#ffe3ef"/><stop offset=".7" stop-color="#d8f3ee"/>':''}<stop offset="1" stop-color="${b}"/></linearGradient>`).join('');
+let jnE='s';
+function drawEmb(){
+  const h=hoje(),de=jnE=='7'?soma(h,-6):jnE=='30'?soma(h,-29):'',l=moeV().map(m=>{const v=totM(m[0],de);return{m,v,p:v/m[4]}}).sort((a,b)=>b.p-a.p),mx=l[0]?.p||1,tem=l.filter(x=>x.v>0);
+  $$('#emJ button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==jnE));
+  $('#emR').innerHTML=tem.map(({m,v,p},i)=>`<li><button class="rkb" data-m="${m[0]}"><span class="rkn">${['🥇','🥈','🥉'][i]||i+1+'º'}</span><span class="pt" style="flex:1;margin:0"><span>${m[3]}<b>${nM(m,v)}</b></span><span class="bar"><i style="width:${Math.max(3,p/mx*100)}%;--c:#ffb01f"></i></span></span></button></li>`).join('')||'<li class="none">O ranking aparece com os primeiros registros.</li>';
+  const zr=l.filter(x=>!x.v);$('#emZ').textContent=tem.length&&zr.length?'Ainda sem moedas'+(jnE=='s'?'':' neste período')+': '+zr.map(x=>x.m[3]).join(', ')+'.':'';
+  const tt=moeV().map(m=>({m,v:totM(m[0]),n:nivE_(m)})),g=tt.filter(x=>x.n>=0).length;$('#emB').textContent=g+' de '+tt.length;
+  $('#emA').innerHTML=tt.sort((a,b)=>b.n-a.n||b.v/b.m[4]-a.v/a.m[4]).map(({m,v,n})=>{const f=n<9?alvoE(m,n+1):0;return`<button class="emc" data-m="${m[0]}">${medalha(m,n)}<b>${m[3]}</b><small>${n<0?'Falta o Papel':EMN[n][0]}</small>${f?`<span class="bar"><i style="width:${clamp(v/f,0,1)*100}%;--c:#35c24f"></i></span><small>${nM(m,v).replace(/ \S+$/,'')} de ${nM(m,f)}</small>`:'<small>Nível máximo!</small>'}</button>`}).join('');
+}
+$('#emJ').onclick=e=>{const b=e.target.closest('button');if(b){jnE=b.dataset.v;drawEmb()}};
+function drawEmP(){ // no Perfil: só os conquistados que a pessoa quis mostrar
+  const nx=J().embX||[],l=moeV().map(m=>({m,n:nivE_(m)})).filter(x=>x.n>=0),v=l.filter(x=>!nx.includes(x.m[0])).sort((a,b)=>b.n-a.n);
+  $('#epL').innerHTML=v.map(({m,n})=>`<button class="emc" data-m="${m[0]}">${medalha(m,n)}<b>${EMN[n][0]}</b><small>${m[3]}</small></button>`).join('');
+  $('#epV').hidden=!!v.length;$('#epV').textContent=l.length?'Você escondeu todos os emblemas. Toque em “Ver ranking e emblemas” para escolher.':'Junte moedas para ganhar seu primeiro emblema, o de Papel.';
+}
+let emA_=null;
+function openEm(k){const m=MOE.find(x=>x[0]==k);if(!m)return;emA_=k;const v=totM(k),n=nivE_(m),f=n<9?alvoE(m,n+1):0;
+  $('#emq').textContent=m[1]+' '+m[3];$('#emI').innerHTML=medalha(m,n);$('#emT').textContent=n<0?'Sem emblema ainda':'Emblema de '+EMN[n][0];$('#emP').innerHTML=`Você juntou <b>${nM(m,v)}</b>${f?`. Faltam <b>${nM(m,Math.ceil((f-v)*2)/2)}</b> para ${EMN[n+1][0]}.`:'. É o nível máximo!'}`;$('#emC').textContent=m[7];
+  $('#emN').innerHTML=EMN.map((e,i)=>`<li class="${i<=n?'tem':''}"><span class="mini">${medalha(m,i)}</span><div><b>${e[0]}</b><span>${nM(m,alvoE(m,i))}</span></div>${i<=n?'<strong class="vl in">✓</strong>':''}</li>`).join('');
+  $('#emXb').hidden=n<0;$('#emX').checked=!(J().embX||[]).includes(k);if(!$('#demb').open)$('#demb').showModal()}
+$('#emX').onchange=e=>edit('jogo',j=>{const l=(j.embX||[]).filter(x=>x!=emA_);j.embX=e.target.checked?l:[...l,emA_]});
+$('#emG').onclick=()=>{$('#demb').close();const m=MOE.find(x=>x[0]==emA_);tab(m[6])};
+for(const i of['emR','emA','epL'])$('#'+i).addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)openEm(b.dataset.m)});
+$('#epB').onclick=()=>tab('emb');
+/* comemora quando um emblema sobe. Na primeira vez só anota o que a pessoa já tinha */
+let emT_;const agE=()=>{clearTimeout(emT_);emT_=setTimeout(vigiaE,900)};
+function vigiaE(){
+  if(ref&&!synced||document.querySelector('dialog[open]')||/INPUT|TEXTAREA/.test(document.activeElement?.tagName))return;const a=meC;meC=new Map();let l;try{l=MOE.map(m=>[m,nivE_(m)])}finally{meC=a}
+  const v=J().emb,n=Object.fromEntries(l.filter(x=>x[1]>=0).map(([m,q])=>[m[0],q])),ig=JSON.stringify(v||{})==JSON.stringify(n);if(ig)return;
+  const up=v?l.filter(([m,q])=>q>(v[m[0]]??-1)):l.filter(x=>x[1]>=0),sobe=up.filter(([m])=>moeV().includes(m)).sort((a,b)=>b[1]-a[1]);edit('jogo',j=>{j.emb=n});if(!sobe.length)return;
+  const antigo=!v&&sobe.length>1;if(antigo)return toast({text:`Você já tem ${sobe.length} emblemas pelo que registrou! Estão no Perfil.`});
+  const[m,q]=sobe[0];$('#fface').innerHTML=medalha(m,q);$('#ftit').textContent='Emblema de '+EMN[q][0]+'!';$('#fpts').innerHTML=`${m[3]}<br><small style="font-size:16px;font-weight:400">${sobe.length>1?`E mais ${sobe.length-1} no seu Perfil.`:'Já está no seu Perfil.'}</small>`;$('#festa').showModal();
+}
+
 /* ========== registro rápido ========== */
 let qkP=[],qkN={};
 const tiraM=(m,k,id)=>edit(m,d=>{d[k]=d[k].filter(y=>y.id!=id)});
@@ -2987,7 +3191,7 @@ const QB_=[ // básicos: [chave, texto, barra, o que faz]
  ['wc',()=>'🚽 Banheiro','bexiga',()=>poeWc('t')],['banho',()=>'🚿 Banho','higiene',()=>poeHig('banho').un],['dentes',()=>'🪥 Dentes','higiene',()=>poeHig('dentes').un],['orei',()=>'🙏 Orei','espirito',()=>poeFe('ora',{n:2}).un]];
 function repete(){ // o que mais aparece nos últimos 30 dias
   const de=Date.now()-30*DAY,c={},add=(k,x,n,fn)=>{const o=c[k]??={k,n:0,nome:n,fn,t:0};o.n++;if(x>=o.t){o.t=x;o.fn=fn;o.nome=n}};
-  const novo=x=>{const t=Date.now(),y=JSON.parse(JSON.stringify(x));return{...y,id:uid(),t,d:hoje()}},rt=x=>String(x.id).startsWith('rt-');
+  const novo=x=>{const t=Date.now(),y=JSON.parse(JSON.stringify(x));delete y.hr;return{...y,id:uid(),t,d:hoje()}},rt=x=>String(x.id).startsWith('rt-');
   all('comida').filter(x=>x.t>de&&x.r&&!x.k?.includes('pulei')).forEach(x=>{if(eBeb(x)){const e=x.b&&/^\p{Extended_Pictographic}/u.test(x.b)?'':'💧 ';return add('b|'+x.b+x.ml,x.t,e+x.b+(x.ml?', '+x.ml+' ml':''),()=>poeCom({...novo(x),k:[]},false).un)}const it=x.it?.join(', ')||(x.k||[]).map(k=>COM[k]?.[0].replace(/^\S+ /,'')).join(', ');add('c|'+x.r+it,x.t,'🥖 '+x.r+(it?': '+it:''),()=>poeCom({...novo(x),k:x.k||[],n:'',sc:undefined},true).un)});
   all('mov').filter(x=>x.t>de&&!rt(x)).forEach(x=>add('m|'+[x.k,x.o,x.min,x.q,x.nome,x.deg],x.t,'⚡ '+nomeM(x)+(x.k=='escada'?', '+x.deg+' degraus':', '+hm(+x.min)),()=>poeM('mov',novo(x))));
   all('estudo').filter(x=>x.t>de&&!rt(x)&&!x.lv).forEach(x=>add('e|'+[x.m,x.min,x.o],x.t,'🧠 '+x.m+', '+hm(+x.min),()=>{const u=poeM('estudo',novo(x)),v=encheB('intelecto',cer(x)*.075);return()=>{u();v()}}));
@@ -3066,8 +3270,8 @@ $('#dmod').addEventListener('click',e=>{const b=e.target.closest('button[data-t]
 
 /* ---------- navegação ---------- */
 let tb='painel';
-const R={painel:drawPanel,fe:drawFe,estudo:drawInt,mov:drawMov,comida:drawComida,rotina:drawRot,vida:drawVida,sono:drawSono,corpo:drawCorpo,loja:drawLoja,skills:drawSkills,gente:drawRel,inter:drawInter,trab:drawTrab,resumo:drawResumo,perfil:drawPerfil,humor:drawHumor,saude:drawSaude,metas:drawMetas,fin:drawFin,conf:drawConf};
-function draw(){const a=meC;meC=new Map();try{drawPanel();if(tb!='painel')R[tb]()}finally{meC=a}}
+const R={painel:drawPanel,emb:drawEmb,fe:drawFe,estudo:drawInt,mov:drawMov,comida:drawComida,rotina:drawRot,vida:drawVida,sono:drawSono,corpo:drawCorpo,loja:drawLoja,skills:drawSkills,gente:drawRel,inter:drawInter,trab:drawTrab,resumo:drawResumo,perfil:drawPerfil,humor:drawHumor,saude:drawSaude,metas:drawMetas,fin:drawFin,conf:drawConf};
+function draw(){const a=meC;meC=new Map();try{drawPanel();if(tb!='painel')R[tb]()}finally{meC=a}agE()}
 function tab(t){hide();tb=t;$('#qk').hidden=t!='painel';$$('main>section').forEach(s=>s.hidden=s.id!='t-'+t);$$('nav button').forEach(b=>b.setAttribute('aria-current',(b.dataset.t||'mod')==(t=='painel'||t=='perfil'?t:t=='conf'?'':'mod')?'page':'false'));scrollTo(0,0);draw();drawRadio()}
 $('nav').onclick=e=>{const b=e.target.closest('button');if(b?.dataset.t)tab(b.dataset.t)};
 $$('dialog').forEach(d=>{const x=d.querySelector('.x');x.innerHTML=X;x.onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})});
